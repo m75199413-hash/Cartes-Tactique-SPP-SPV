@@ -28662,6 +28662,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          5.552119,
+          46.217629
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Izernore (SDIS 01 - Ain)",
+        "description": "1 VSAV\n1 FPTSR\n1 CCF4\n1 VTU\n1 VLHR\n1 VL"
+      },
+      "id": "Yb2aY"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           5.399909,
@@ -28911,7 +28926,7 @@
           "labelInteractive": true
         },
         "name": "CIS Pont de Vaux (SDIS 01 - Ain)",
-        "description": "41 SPV\n\n700 interventions annuelles\n\n2 VSAV (dont 1 RD)\n1 CCRSR\n1 CCGC\n1 VTU\n1 VL\n1 VLHR\n1 MPR\n1 BLS\n1 BMS\n1 RPO\n1 RGE"
+        "description": "41 SPV\n\n807 interventions en 2025\n\n2 VSAV (dont 1 RD)\n1 CCRSR\n1 CCGC\n1 VTU\n1 VL\n1 VLHR\n1 MPR\n1 BLS\n1 BMS\n1 RPO\n1 RGE"
       },
       "id": "I3Njg"
     },
@@ -28990,7 +29005,7 @@
           "labelInteractive": true
         },
         "name": "CIS Seillon (SDIS 01 - Ain)",
-        "description": "52 SPV dont 2 ISP\n\n700 interventions annuelles\n\n2 VSAV\n1 FPT\n1 VTU\n1 VL"
+        "description": "52 SPV dont 2 ISP\n\n1 350 interventions en 2025\n\n2 VSAV\n1 CCR\n1 VTU\n1 VLHR\n1 VL"
       },
       "id": "k0NDE"
     },
@@ -29415,6 +29430,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          5.554093,
+          46.139482
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CPI Saint Martin du Frêne (SDIS 01 - Ain)",
+        "description": "1 VPI\n1 VL"
+      },
+      "id": "bHD2h"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           5.117172,
           46.281672
         ],
@@ -29498,6 +29528,51 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          5.352032,
+          45.982053
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CSP Ambérieu en Bugey (SDIS 01 - Ain)",
+        "description": "25 SPP\n70 SPV\n\n3 000 interventions annuelles\n\n3 VSAV\n1 VLI\n1 FPTSR\n1 FPT\n2 BEA\n2 CCF\n1 CCEM\n1 VTP\n1 VTU\n1 VLHR\n3 VL\n1 VLC"
+      },
+      "id": "MmbW4"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.808506,
+          46.114122
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CSP Bellegarde sur Valserine (SDIS 01 - Ain)",
+        "description": "3 VSAV\n1 VSRM\n1 FPTSR-RR\n1 CCR\n1 EPS\n1 CCF\n1 CCGC\n1 VTP\n1 PCM\n1 VTU\n1 VLHR\n2 VLCG\n2 VLOG\n2 VL\n1 VL\n1 MPR\n1 CSL\n1 RPO\n1 RLC\n1 RMV\n"
+      },
+      "id": "ghg5l"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.704114,
+          45.756909
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CSP Belley (SDIS 01 - Ain)",
+        "description": "1 900 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 CCR\n1 EPC\n1 CCF4\n1 CDHR\n1 VSMP\n1 VTU\n1 VLHR\n2 VL\n1 VLC\n1 CSL\n1 MPR"
+      },
+      "id": "wQyXh"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           5.663012,
           46.26806
         ],
@@ -29527,81 +29602,6 @@
         "description": "17 SPV\n\n150 interventions annuelles\n\n1 FPT\n1 VTU\n1 VL\n1 MPR"
       },
       "id": "kzNDQ"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          5.554093,
-          46.139482
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CPI Saint Martin du Frêne (SDIS 01 - Ain)",
-        "description": "1 VPI\n1 VL"
-      },
-      "id": "bHD2h"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          5.552119,
-          46.217629
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Izernore (SDIS 01 - Ain)",
-        "description": "1 VSAV\n1 FPTSR\n1 CCF4\n1 VTU\n1 VLHR\n1 VL"
-      },
-      "id": "Yb2aY"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          5.352032,
-          45.982053
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CSP Ambérieu en Bugey (SDIS 01 - Ain)",
-        "description": "25 SPP\n70 SPV\n\n3 000 interventions annuelles\n\n3 VSAV\n1 VLI\n1 FPTSR\n1 FPT\n2 BEA\n2 CCF\n1 CCEM\n1 VTP\n1 VTU\n1 VLHR\n3 VL\n1 VLC"
-      },
-      "id": "MmbW4"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          5.704114,
-          45.756909
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CSP Belley (SDIS 01 - Ain)",
-        "description": "1 900 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 CCR\n1 EPC\n1 CCF4\n1 CDHR\n1 VSMP\n1 VTU\n1 VLHR\n2 VL\n1 VLC\n1 CSL\n1 MPR"
-      },
-      "id": "wQyXh"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          5.808506,
-          46.114122
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CSP Bellegarde sur Valserine (SDIS 01 - Ain)",
-        "description": "3 VSAV\n1 VSRM\n1 FPTSR-RR\n1 CCR\n1 EPS\n1 CCF\n1 CCGC\n1 VTP\n1 PCM\n1 VTU\n1 VLHR\n2 VLCG\n2 VLOG\n2 VL\n1 VL\n1 MPR\n1 CSL\n1 RPO\n1 RLC\n1 RMV\n"
-      },
-      "id": "ghg5l"
     },
     {
       "type": "Feature",
@@ -34502,6 +34502,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          3.198792,
+          45.249692
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Massiac (SDIS 15 - Cantal)",
+        "description": "1 VSAV\n1 VBS\n1 FPTSR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
+      },
+      "id": "No8h5"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           0.033689,
           45.47375
         ],
@@ -34701,6 +34716,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          0.18541,
+          45.657177
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CSP Angoulème (SDIS 16 - Charente)",
+        "description": "3 VSAV\n1 VSRM\n2 FPTL\n1 FPT\n1 EPS18\n1 EPC\n1 CCF4\n1 CMIC\n1 VPL\n1 VGRIMP\n1 VPCE\n1 CEPOL\n1 VTU\n2 VLHR\n1 VLCG\n1 CSL\n2 BRS\n3 VL"
+      },
+      "id": "YYl3E"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           0.098802,
           45.612881
         ],
@@ -34716,16 +34746,31 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          0.18541,
-          45.657177
+          -0.232692,
+          45.383223
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CSP Angoulème (SDIS 16 - Charente)",
-        "description": "3 VSAV\n1 VSRM\n2 FPTL\n1 FPT\n1 EPS18\n1 EPC\n1 CCF4\n1 CMIC\n1 VPL\n1 VGRIMP\n1 VPCE\n1 CEPOL\n1 VTU\n2 VLHR\n1 VLCG\n1 CSL\n2 BRS\n3 VL"
+        "name": "CIS Baignes Sainte Radegonde (SDIS 16 - Charente)",
+        "description": "373 interventions en 2024\n\n1 VSAV\n1 FPTSR\n2 CCF\n1 VTU\n1 VLHR\n1 MPR"
       },
-      "id": "YYl3E"
+      "id": "B4bkL"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.351112,
+          46.022007
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Aulnay de Saintonge (SDIS 17 - Charente Maritime)",
+        "description": "30 SPV dont 4 SSSM\n\n1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLSM\n1 VL"
+      },
+      "id": "UJncg"
     },
     {
       "type": "Feature",
@@ -34846,6 +34891,21 @@
         "description": "2 VSAV\n1 FPTSR\n2 CCF\n1 VTU\n1 VLHR\n1 VL"
       },
       "id": "zZaXG"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.235562,
+          45.972573
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Néré (SDIS 17 - Charente Maritime)",
+        "description": "150 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VTU\n1 VL"
+      },
+      "id": "7QH4L"
     },
     {
       "type": "Feature",
@@ -35020,31 +35080,31 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          -0.235562,
-          45.972573
+          -0.186059,
+          45.21689
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Néré (SDIS 17 - Charente Maritime)",
-        "description": "150 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VTU\n1 VL"
+        "name": "CIS Montguyon (SDIS 17 - Charente Maritime)",
+        "description": "1 VSAV\n1 FPTSR\n1 BEA\n2 CCF6\n1 VTUHR\n1 VLHR\n1 VL\n1 MPR"
       },
-      "id": "7QH4L"
+      "id": "81xe1"
     },
     {
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          -0.351112,
-          46.022007
+          -0.298412,
+          45.525414
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Aulnay de Saintonge (SDIS 17 - Charente Maritime)",
-        "description": "30 SPV dont 4 SSSM\n\n1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLSM\n1 VL"
+        "name": "CIS Archiac (SDIS 17 - Charente Maritime)",
+        "description": "19 SPV\n\n1 VSAV\n1 FPTSR\n2 CCF\n1 VTUHR\n1 VLHR\n1 MPR"
       },
-      "id": "UJncg"
+      "id": "ymW32"
     },
     {
       "type": "Feature",
@@ -48155,6 +48215,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          3.818489,
+          45.219093
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Bellevue la Montagne (SDIS 43 - Haute Loire)",
+        "description": "1 VSAV\n1 CCFU\n1 CCGC\n1 VLHR"
+      },
+      "id": "p9oeO"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           3.887057,
           44.964646
         ],
@@ -48327,6 +48402,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          3.752475,
+          45.084672
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Loudes (SDIS 43 - Haute Loire)",
+        "description": "34 SPV\n\n300 interventions en 2025\n\n1 VSAV\n1 CCR\n1 VLHR\n1 VL"
+      },
+      "id": "Ha78G"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           4.321001,
@@ -48422,6 +48512,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          3.90344,
+          45.248378
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Pierre du Champ (SDIS 43 - Haute Loire)",
+        "description": "16 SPV\n\n120 interventions en 2024\n\n1 VSAV\n1 CCFU\n1 VLHR"
+      },
+      "id": "qFEgy"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           3.908644,
           45.146226
         ],
@@ -48432,6 +48537,21 @@
         "description": "17 SPV\n\n112 interventions en 2025\n\n1 CCF\n1 VTUHR\n1 VTP\n1 VLOG"
       },
       "id": "hkaku"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.563883,
+          45.141897
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS SAINT-GEORGES / MAZEYRAT-D'ALLIER (SDIS 43 - Haute Loire)",
+        "description": "25 SPV\n\n348 interventions en 2025\n\n1 VSAV\n1 VSRM\n1 CCR\n1 VLHR"
+      },
+      "id": "A3InX"
     },
     {
       "type": "Feature",
@@ -48482,6 +48602,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          3.991535,
+          45.307624
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Tiranges (SDIS 43 - Loire)",
+        "description": "1 VSAV\n1 CCFU\n1 VLHR\n1 MPR"
+      },
+      "id": "9ogHq"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           4.266987,
           45.297794
         ],
@@ -48512,76 +48647,16 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          3.991535,
-          45.307624
+          3.275106,
+          45.386381
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Tiranges (SDIS 43 - Loire)",
-        "description": "1 VSAV\n1 CCFU\n1 VLHR\n1 MPR"
+        "name": "CIS Lempdes sur Allagnon (SDIS 43 - Haute Loire)",
+        "description": "1 VSAV\n1 VSRL\n1 CCR\n1 VTP\n1 VLHR"
       },
-      "id": "9ogHq"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          3.90344,
-          45.248378
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Saint Pierre du Champ (SDIS 43 - Haute Loire)",
-        "description": "16 SPV\n\n120 interventions en 2024\n\n1 VSAV\n1 CCFU\n1 VLHR"
-      },
-      "id": "qFEgy"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          3.818489,
-          45.219093
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Bellevue la Montagne (SDIS 43 - Haute Loire)",
-        "description": "1 VSAV\n1 CCFU\n1 CCGC\n1 VLHR"
-      },
-      "id": "p9oeO"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          3.563883,
-          45.141897
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS SAINT-GEORGES / MAZEYRAT-D'ALLIER (SDIS 43 - Haute Loire)",
-        "description": "25 SPV\n\n348 interventions en 2025\n\n1 VSAV\n1 VSRM\n1 CCR\n1 VLHR"
-      },
-      "id": "A3InX"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          3.752475,
-          45.084672
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Loudes (SDIS 43 - Haute Loire)",
-        "description": "34 SPV\n\n300 interventions en 2025\n\n1 VSAV\n1 CCR\n1 VLHR\n1 VL"
-      },
-      "id": "Ha78G"
+      "id": "86t49"
     },
     {
       "type": "Feature",
@@ -51128,6 +51203,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          3.119817,
+          44.817137
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Fournels (SDIS 48 - Lozère)",
+        "description": "1 VSAV\n1 FPTL\n1 CCF\n1 VLTT"
+      },
+      "id": "vHP7v"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           3.628235,
           44.780365
         ],
@@ -51301,6 +51391,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          3.385044,
+          44.781028
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint-Alban-sur-Limagnole (SDIS 48 - Lozère)",
+        "description": "1 VSAV\n1 CCFU\n1 CCGC\n2 VLTT"
+      },
+      "id": "uTmFv"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           3.932945,
           44.432998
         ],
@@ -51311,6 +51416,21 @@
         "description": "34 SPV\n\n2 VSAV\n1 FPTLSR\n2 CCF\n1 CCGC\n1 VTUHR\n1 VTP\n1 VLHR\n1 VL\n1 BRS"
       },
       "id": "EGXOm"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.897067,
+          44.333204
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CPI Vialas (SDIS 48 - Lozère)",
+        "description": "1 VLPS HR\n1 CIM\n1 CCF\n1 VLTT"
+      },
+      "id": "08iZv"
     },
     {
       "type": "Feature",
@@ -51335,16 +51455,16 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          3.897067,
-          44.333204
+          3.340734,
+          44.864271
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CPI Vialas (SDIS 48 - Lozère)",
-        "description": "1 VLPS HR\n1 CIM\n1 CCF\n1 VLTT"
+        "name": "CIS Le Malzieu (SDIS 48 - Lozère)",
+        "description": "1 VSAV\n1 CCFU\n2 VLTT"
       },
-      "id": "08iZv"
+      "id": "Zdfig"
     },
     {
       "type": "Feature",
@@ -60234,6 +60354,36 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          2.484348,
+          42.404525
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Prats de Mollo (SDIS 66 - Pyrénées Orientales)",
+        "description": "1 VSAV\n1 FPTHR\n1 CCF\n1 VTUHR\n1 VLHR"
+      },
+      "id": "WOCZL"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          2.67185,
+          42.475852
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Vallespir (SDIS 66 - Pyrénées Orientales)",
+        "description": "2 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 VTU\n2 VLHR\n1 VL\n1 MPR"
+      },
+      "id": "3aWBf"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           7.770649,
@@ -63426,6 +63576,21 @@
         "description": "19 SPV\n\n400 interventions annuelles\n\n1 VPI INC/OD\n1 VPI SAP\n1 VL"
       },
       "id": "Y2MjA"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.660349,
+          46.610311
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Gengoux le National (SDIS 71 - Saône et Loire)",
+        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VL"
+      },
+      "id": "EyHMf"
     },
     {
       "type": "Feature",
