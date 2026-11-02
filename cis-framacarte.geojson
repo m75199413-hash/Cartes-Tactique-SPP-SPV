@@ -26437,25 +26437,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.444037,
-          46.662309
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CSP La Roche Sur Yon (SDIS 85 - Vendée)",
-        "description": "54 SPP\n57 SPV\n\n5 000 interventions annuelles\n\n4 VSAV\n1 VSRS\n1 FPTL\n1 FPT\n1 BEA\n1 CCF\n1 CCGC\n1 VTU\n4 VLOD\n1 VLC\n1 VPCE\n1 CEDA\n1 CESD\n1 VLHR\n1 BLS"
-      },
-      "id": "I1MDI"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.182307,
           46.166338
         ]
@@ -28049,11 +28030,11 @@
     {
       "type": "Feature",
       "geometry": {
-        "type": "Point",
         "coordinates": [
-          6.739141,
-          49.1612
-        ]
+          6.739683,
+          49.160955
+        ],
+        "type": "Point"
       },
       "properties": {
         "_umap_options": {
@@ -33541,7 +33522,7 @@
           "labelInteractive": true
         },
         "name": "CIS Vire (SDIS 14 - Calvados)",
-        "description": "12 SPP\n54 SPV\n\n1 605 interventions en 2025\n\n3 VSAV dont 1 réserve compagnie\n1 FPTSR\n1 FPT\n1 EPS\n1 CCFS\n2 VTU\n1 VIRT\n2 VPCE\n1 CEPMA\n1 CEDA\n1 VTP\n1 VLU\n1 VLC\n1 VLCG\n1 VLHR\n1 MPR\n1 BRS"
+        "description": "12 SPP\n63 SPV\n\n1 700 interventions en 2025\n\n3 VSAV dont 1 réserve compagnie\n1 FPTSR\n1 FPT\n1 EPS\n1 CCFS\n2 VTU\n1 VIRT\n2 VPCE\n1 CEPMA\n1 CEDA\n1 VTP\n1 VLU\n1 VLC\n1 VLCG\n1 VLHR\n1 MPR\n1 BRS"
       },
       "id": "I4OTQ"
     },
@@ -34517,6 +34498,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          -0.232692,
+          45.383223
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Baignes Sainte Radegonde (SDIS 16 - Charente)",
+        "description": "373 interventions en 2024\n\n1 VSAV\n1 FPTSR\n2 CCF\n1 VTU\n1 VLHR\n1 MPR"
+      },
+      "id": "B4bkL"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           0.033689,
           45.47375
         ],
@@ -34746,16 +34742,16 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          -0.232692,
-          45.383223
+          0.72145,
+          45.874234
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Baignes Sainte Radegonde (SDIS 16 - Charente)",
-        "description": "373 interventions en 2024\n\n1 VSAV\n1 FPTSR\n2 CCF\n1 VTU\n1 VLHR\n1 MPR"
+        "name": "CIS Chabanais (SDIS 16 - Charente)",
+        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 VTP\n1 VTU\n1 VL\n1 BRS\n1 MPR"
       },
-      "id": "B4bkL"
+      "id": "cyzng"
     },
     {
       "type": "Feature",
@@ -36429,7 +36425,7 @@
       },
       "properties": {
         "name": "CIS Toutry (SDIS 21 - Côte d'Or)",
-        "description": "15 SPV\n\n1 VSAV\n1 FPTL\n1 VTU\n1 VL"
+        "description": "15 SPV\n\n1 VSAV\n1 CCFU\n1 VTU\n1 VLHR"
       },
       "id": "Y2MDg"
     },
@@ -55292,6 +55288,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.957894,
+          49.472802
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "UO Audun le Tiche (SDIS 57 - Moselle)",
+        "description": "13 SPP\n27 SPV\n\n1 450 interventions par an\n\n2 VSAV \n1 FPTSR\n1 EPA\n1 CCF\n1 VPR\n1 VLTT \n1 VID \n1 VLCG "
+      },
+      "id": "IzODM"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.938097,
           49.168661
         ]
@@ -55891,7 +55906,7 @@
           "labelInteractive": true
         },
         "name": "UO Petite Roselle (SDIS 57 - Moselle)",
-        "description": "22 SPV\n\n270 interventions annuelles\n\n1 VPS"
+        "description": "22 SPV\n\n270 interventions annuelles\n\n1 VPS\n1 VSO\n1 VTU"
       },
       "id": "Q2NjM"
     },
@@ -56160,25 +56175,6 @@
         "description": "9 SPP\n50 SPV\n\n2 500 interventions annuelles\n\n2 VSAV\n1 FSR\n1 FPT\n1 BEA\n1 CCF\n1 CCGC\n1 VPR\n1 VID\n1 VL\n1 VTP\n1 VLCG\n1 BRS"
       },
       "id": "AxODI"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.957894,
-          49.472802
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "UO Audun le Tiche (SDIS 57 - Moselle)",
-        "description": "13 SPP\n27 SPV\n\n1 450 interventions par an\n\n2 VSAV \n1 FPTSR\n1 EPA\n1 CCF\n1 VPR\n1 VLTT \n1 VID \n1 VLCG "
-      },
-      "id": "IzODM"
     },
     {
       "type": "Feature",
@@ -63645,6 +63641,36 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          0.361884,
+          48.144381
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Beaufay (SDIS 72 - Sarthe)",
+        "description": "1 VSAV\n1 CCR\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "8BfaP"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.133917,
+          48.230413
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Beaumont sur Sarthe (SDIS 72 - Sarthe)",
+        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
+      },
+      "id": "Xv0eV"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           0.416971,
           48.1726
         ],
@@ -63719,6 +63745,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          0.492883,
+          48.051435
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Connerré (SDIS 72 - Sarthe)",
+        "description": "1 SPP\n45 SPV\n\n780 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 BRS\n1 MPR"
+      },
+      "id": "JRQQl"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           0.282898,
@@ -63760,6 +63801,36 @@
         "description": "22 SPV\n\n413 interventions en 2022\n\n1 VSAV\n1 VSRL\n1 CCR\n1 VTU\n1 VL"
       },
       "id": "A5NTA"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.023303,
+          47.88736
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS La Suze sur Sarthe (SDIS 72 - Sarthe)",
+        "description": "54 SPV\n\n625 interventions en 2025\n\n1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 BRS\n1 MPR"
+      },
+      "id": "koMZW"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.475588,
+          48.009319
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Le Breil sur Mérize (SDIS 72 - Sarthe)",
+        "description": "27 SPV\n\n350 interventions annuelles\n\n1 VSAV\n1 CCF\n1 VTUB\n1 VLHR"
+      },
+      "id": "1Iwaz"
     },
     {
       "type": "Feature",
@@ -63840,6 +63911,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          0.372934,
+          48.350246
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mamers (SDIS 72 - Sarthe)",
+        "description": "2 VSAV\n1 FPTSR\n1 EPS\n1 CCF4\n1 VPSA\n1 VTU\n1 VLHR\n2 VL\n1 MPR"
+      },
+      "id": "xLbqK"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           0.511894,
           47.713584
         ],
@@ -63900,6 +63986,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          -0.210414,
+          47.841656
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Parcé sur Sarthe (SDIS 72 - Sarthe)",
+        "description": "20 SPV\n\n150 interventions annuelles\n\n1 CCF\n1 VTUB\n1 VL"
+      },
+      "id": "q3q61"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           0.364759,
           47.929154
         ],
@@ -63910,6 +64011,36 @@
         "description": "53 SPV\n\n400 interventions annuelles\n\n1 VSAV\n1 FPTSR\n1 CCF4\n1 CCGC\n1 VTU\n1 VLHR\n1 VL\n1 BRS"
       },
       "id": "LubEl"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.110024,
+          47.850089
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Parigné le Pôlin (SDIS 72 - Sarthe)",
+        "description": "400 interventions en 2023\n\n1 VSAV\n1 CCRL\n1 CCF\n1 VLHR"
+      },
+      "id": "IV4J3"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.325685,
+          47.761441
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Précigné (SDIS 72 - Sarthe)",
+        "description": "1 VSAV\n1 CCF\n1 VAR\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "5WHuc"
     },
     {
       "type": "Feature",
@@ -63925,6 +64056,21 @@
         "description": "1 VSAV\n1 VSRL\n1 CCF\n1 VTU\n1 VL"
       },
       "id": "IxNzE"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.316114,
+          47.82656
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Sablé Sur Sarthe (SDIS 72 - Sarthe)",
+        "description": "10 SPP\n46 SPV\n\n1 400 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 FPT\n1 EPS\n1 CCF\n1 CCGC\n1 VRC\n1 VTU\n1 VL\n1 VLC\n1 MPR"
+      },
+      "id": "5H8KQ"
     },
     {
       "type": "Feature",
@@ -63975,6 +64121,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          0.167091,
+          48.142481
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Jamme sur Sarthe (SDIS 72 - Sarthe)",
+        "description": "37 SPV\n\n450 interventions en 2025\n\n1 VSAV\n1 CCR\n1 VTUB\n1 VL\n1 BRS\n1 MPR"
+      },
+      "id": "AvrrZ"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           0.652742,
           48.088701
         ],
@@ -63993,6 +64154,36 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          0.332755,
+          47.870042
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Mars d'Outillé (SDIS 72 - Sarthe)",
+        "description": "130 interventions annuelles\n\n1 CCF\n1 VTU\n1 VLHR"
+      },
+      "id": "HNGuK"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.292704,
+          48.070836
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Savigné l'Evêque (SDIS 72 - Sarthe)",
+        "description": "38 SPV\n\n365 interventions annuelles\n\n1 VSAV\n1 FPT\n1 CCR\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
+      },
+      "id": "loJY2"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           -0.131857,
@@ -64004,6 +64195,21 @@
         "description": "32 SPV\n\n1 VSAV\n1 FPTSR\n1 BEA\n1 CCF\n1 VTP\n1 VTU\n1 VLHR\n1 MPR"
       },
       "id": "MzNDA"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.270753,
+          47.888722
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Teloche (SDIS 72 - Sarthe)",
+        "description": "400 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VTUB\n1 VL"
+      },
+      "id": "UveW4"
     },
     {
       "type": "Feature",
@@ -64043,6 +64249,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          0.270903,
+          48.015999
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Yvré l'Evêque (SDIS 72 - Sarthe)",
+        "description": "1 VSAV\n1 CCRL\n1 VTU\n1 VL"
+      },
+      "id": "K5FbJ"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           0.518492,
           47.740251
         ],
@@ -64053,6 +64274,21 @@
         "description": "1 CCF\n1 VTU\n1 VL"
       },
       "id": "AX2XB"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.421944,
+          47.937999
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CPI Challes (SDIS 72 - Sarthe)",
+        "description": "18 SPV\n\n180 interventions annuelles\n\n1 CCF\n1 VTU\n1 VLHR"
+      },
+      "id": "crqf1"
     },
     {
       "type": "Feature",
@@ -64118,6 +64354,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          -0.117599,
+          48.073002
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CPI Saint Symphorien (SDIS 72 - Sarthe)",
+        "description": "126 interventions en 2025\n\n1 CCF\n1 VTU\n1 VL"
+      },
+      "id": "RBpXd"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           -0.108624,
           48.297266
         ],
@@ -64128,6 +64379,21 @@
         "description": "14 SPV\n\n97 interventions en 2025\n\n1 CCRL\n1 VL"
       },
       "id": "AwIw0"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.234919,
+          48.137405
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CPI Souligné sous Ballon (SDIS 72 - Sarthe)",
+        "description": "10 SPV\n\n114 interventions en 2025\n\n1 CCF\n1 VTUP\n1 VLHR"
+      },
+      "id": "2zvVO"
     },
     {
       "type": "Feature",
@@ -64193,21 +64459,6 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          0.171919,
-          48.017933
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CSP Le Mans - Degré (SDIS 72 - Sarthe)",
-        "description": "4 VSAV\n1 VSSAN\n1 FPTSR\n2 FPT\n1 VPI\n1 BEA\n1 EPA\n1 CCF\n1 CCGC\n2 VTU\n1 VAR\n1 VPL\n2 VPCE\n1 CEMF\n1 CEPOL\n1 CMIC\n1 VGRIMP\n1 VIA\n1 VLHR\n1 CSL\n1 VLCG\n1 PCC\n3 VL\n1 VLC"
-      },
-      "id": "Y4MDk"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
           0.661948,
           48.178524
         ],
@@ -64223,271 +64474,16 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          0.167091,
-          48.142481
+          0.171919,
+          48.017933
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Saint Jamme sur Sarthe (SDIS 72 - Sarthe)",
-        "description": "37 SPV\n\n450 interventions en 2025\n\n1 VSAV\n1 CCR\n1 VTUB\n1 VL\n1 BRS\n1 MPR"
+        "name": "CSP Le Mans - Degré (SDIS 72 - Sarthe)",
+        "description": "4 VSAV\n1 VSSAN\n1 FPTSR\n2 FPT\n1 VPI\n1 BEA\n1 EPA\n1 CCF\n1 CCGC\n2 VTU\n1 VAR\n1 VPL\n2 VPCE\n1 CEMF\n1 CEPOL\n1 CMIC\n1 VGRIMP\n1 VIA\n1 VLHR\n1 CSL\n1 VLCG\n1 PCC\n3 VL\n1 VLC"
       },
-      "id": "AvrrZ"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.234919,
-          48.137405
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CPI Souligné sous Ballon (SDIS 72 - Sarthe)",
-        "description": "10 SPV\n\n114 interventions en 2025\n\n1 CCF\n1 VTUP\n1 VLHR"
-      },
-      "id": "2zvVO"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -0.117599,
-          48.073002
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CPI Saint Symphorien (SDIS 72 - Sarthe)",
-        "description": "126 interventions en 2025\n\n1 CCF\n1 VTU\n1 VL"
-      },
-      "id": "RBpXd"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -0.210414,
-          47.841656
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Parcé sur Sarthe (SDIS 72 - Sarthe)",
-        "description": "20 SPV\n\n150 interventions annuelles\n\n1 CCF\n1 VTUB\n1 VL"
-      },
-      "id": "q3q61"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -0.316114,
-          47.82656
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Sablé Sur Sarthe (SDIS 72 - Sarthe)",
-        "description": "10 SPP\n46 SPV\n\n1 400 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 FPT\n1 EPS\n1 CCF\n1 CCGC\n1 VRC\n1 VTU\n1 VL\n1 VLC\n1 MPR"
-      },
-      "id": "5H8KQ"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -0.325685,
-          47.761441
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Précigné (SDIS 72 - Sarthe)",
-        "description": "1 VSAV\n1 CCF\n1 VAR\n1 VTU\n1 VL\n1 MPR"
-      },
-      "id": "5WHuc"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.270903,
-          48.015999
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Yvré l'Evêque (SDIS 72 - Sarthe)",
-        "description": "1 VSAV\n1 CCRL\n1 VTU\n1 VL"
-      },
-      "id": "K5FbJ"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.023303,
-          47.88736
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS La Suze sur Sarthe (SDIS 72 - Sarthe)",
-        "description": "54 SPV\n\n625 interventions en 2025\n\n1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 BRS\n1 MPR"
-      },
-      "id": "koMZW"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.110024,
-          47.850089
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Parigné le Pôlin (SDIS 72 - Sarthe)",
-        "description": "400 interventions en 2023\n\n1 VSAV\n1 CCRL\n1 CCF\n1 VLHR"
-      },
-      "id": "IV4J3"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.270753,
-          47.888722
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Teloche (SDIS 72 - Sarthe)",
-        "description": "400 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VTUB\n1 VL"
-      },
-      "id": "UveW4"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.332755,
-          47.870042
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Saint Mars d'Outillé (SDIS 72 - Sarthe)",
-        "description": "130 interventions annuelles\n\n1 CCF\n1 VTU\n1 VLHR"
-      },
-      "id": "HNGuK"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.421944,
-          47.937999
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CPI Challes (SDIS 72 - Sarthe)",
-        "description": "18 SPV\n\n180 interventions annuelles\n\n1 CCF\n1 VTU\n1 VLHR"
-      },
-      "id": "crqf1"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.475588,
-          48.009319
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Le Breil sur Mérize (SDIS 72 - Sarthe)",
-        "description": "27 SPV\n\n350 interventions annuelles\n\n1 VSAV\n1 CCF\n1 VTUB\n1 VLHR"
-      },
-      "id": "1Iwaz"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.492883,
-          48.051435
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Connerré (SDIS 72 - Sarthe)",
-        "description": "49 SPV\n\n780 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 BRS\n1 MPR"
-      },
-      "id": "JRQQl"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.292704,
-          48.070836
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Savigné l'Evêque (SDIS 72 - Sarthe)",
-        "description": "38 SPV\n\n365 interventions annuelles\n\n1 VSAV\n1 FPT\n1 CCR\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
-      },
-      "id": "loJY2"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.361884,
-          48.144381
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Beaufay (SDIS 72 - Sarthe)",
-        "description": "1 VSAV\n1 CCR\n1 VTU\n1 VL\n1 MPR"
-      },
-      "id": "8BfaP"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.133917,
-          48.230413
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Beaumont sur Sarthe (SDIS 72 - Sarthe)",
-        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
-      },
-      "id": "Xv0eV"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.372934,
-          48.350246
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Mamers (SDIS 72 - Sarthe)",
-        "description": "2 VSAV\n1 FPTSR\n1 EPS\n1 CCF4\n1 VPSA\n1 VTU\n1 VLHR\n2 VL\n1 MPR"
-      },
-      "id": "xLbqK"
+      "id": "Y4MDk"
     },
     {
       "type": "Feature",
@@ -68206,6 +68202,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          5.170033,
+          44.121637
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Bédoin (SDIS 84 - Vaucluse)",
+        "description": "1 VSAV\n1 CCR-SR\n1 CCF\n1 VTU\n1 VLHR"
+      },
+      "id": "CrMKO"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           -1.608768,
@@ -68927,6 +68938,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          -1.246439,
+          46.350857
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Michel en l'Herm (SDIS 85 - Vendée)",
+        "description": "18 SPV\n\n305 interventions en 2025\n\n1 VSAV\n1 CCR\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "LCelz"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           -1.520308,
@@ -69019,6 +69045,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.307539,
+          46.332021
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS L'Aiguillon sur Mer (SDIS 85 - Vendée)",
+        "description": "20 SPV\n\n420 interventions en 2019\n\n2 VSAV\n1 FPTL\n1 CCF\n1 VLHR\n1 VLOD"
+      },
+      "id": "g1ODU"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.699756,
           46.439336
         ]
@@ -69070,25 +69115,10 @@
     {
       "type": "Feature",
       "geometry": {
-        "coordinates": [
-          -1.246439,
-          46.350857
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Saint Michel en l'Herm (SDIS 85 - Vendée)",
-        "description": "18 SPV\n\n305 interventions en 2025\n\n1 VSAV\n1 CCR\n1 VTU\n1 VL\n1 MPR"
-      },
-      "id": "LCelz"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.307539,
-          46.332021
+          -1.444037,
+          46.662309
         ]
       },
       "properties": {
@@ -69096,10 +69126,160 @@
           "showLabel": null,
           "labelInteractive": true
         },
-        "name": "CS L'Aiguillon sur Mer (SDIS 85 - Vendée)",
-        "description": "20 SPV\n\n420 interventions en 2019\n\n2 VSAV\n1 FPTL\n1 CCF\n1 VLHR\n1 VLOD"
+        "name": "CSP La Roche Sur Yon (SDIS 85 - Vendée)",
+        "description": "54 SPP\n57 SPV\n\n6 000 interventions annuelles\n\n4 VSAV\n1 VSRS\n1 FPTL\n1 FPT\n1 BEA\n1 CCF\n1 CCGC\n1 VTU\n4 VLOD\n1 VLC\n1 VPCE\n1 CEDA\n1 CESD\n1 VLHR\n1 BLS"
       },
-      "id": "g1ODU"
+      "id": "I1MDI"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.506747,
+          46.770947
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Le Poiré sur Vie (SDIS 85 - Vendée)",
+        "description": "41 SPV\n\n600 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD"
+      },
+      "id": "bB0th"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.348915,
+          46.829274
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS La Copechanière (SDIS 85 - Vendée)",
+        "description": "30 SPV\n\n350 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD"
+      },
+      "id": "gmApd"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.319041,
+          46.595341
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Florent des Bois (SDIS 85 - Vendée)",
+        "description": "1 VSAV\n1 CCR\n1 VLOD"
+      },
+      "id": "ruV2f"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.509081,
+          46.574045
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Nieul le Dolent (SDIS 85 - Vendée)",
+        "description": "30 SPV\n\n450 interventions annuelles\n\n2 VSAV\n1 CCR\n1 VLOD\n1 MPR"
+      },
+      "id": "vR9sy"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.209333,
+          46.525548
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mareuil sur Lay (SDIS 85 - Vendée)",
+        "description": "1 VSAV\n1 CCR\n1 VLOD\n1 MPR"
+      },
+      "id": "KCmwt"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.186738,
+          46.723492
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Martin des Noyers (SDIS 85 - Vendée)",
+        "description": "28 SPV\n\n250 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD"
+      },
+      "id": "qEWq4"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.175387,
+          46.853444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Fulgent (SDIS 85 - Vendée)",
+        "description": "37 SPV\n\n370 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD\n1 MPR"
+      },
+      "id": "Sfwk0"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.115005,
+          46.74016
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Sainte Cécile (SDIS 85 - Vendée)",
+        "description": "1 VSAV\n1 CCR\n1 VLOD"
+      },
+      "id": "OpnPz"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.066167,
+          46.786575
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mouchamps (SDIS 85 - Vendée)",
+        "description": "1 VSAV\n1 VSRL\n1 FPTL\n1 CCR\n1 CCF\n1 VLOD\n1 MPR"
+      },
+      "id": "PZnd5"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.895193,
+          46.947644
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Laurent sur Sèvre (SDIS 85 - Vendée)",
+        "description": "1 VSAV\n1 CCR\n1 VLOD\n1 MPR"
+      },
+      "id": "4w0tE"
     },
     {
       "type": "Feature",
@@ -69180,6 +69360,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          0.605503,
+          46.976409
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Les Ormes (SDIS 86 - Vienne)",
+        "description": "1 VSAV\n1 FPT\n1 CCF\n1 VTU\n1 VTP\n1 VL"
+      },
+      "id": "HKwuw"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           -0.007854,
           46.883569
         ],
@@ -69229,16 +69424,91 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          0.605503,
-          46.976409
+          0.081625,
+          47.019939
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Les Ormes (SDIS 86 - Vienne)",
-        "description": "1 VSAV\n1 FPT\n1 CCF\n1 VTU\n1 VTP\n1 VL"
+        "name": "CIS Loudun (SDIS 86 - Vienne)",
+        "description": "50 SPV\n\n1 000 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 CCGC\n1 DA\n1 VTP\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
       },
-      "id": "HKwuw"
+      "id": "kCBZa"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.186167,
+          46.784915
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mirebeau (SDIS 86 - Vienne)",
+        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "1aqK2"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.250003,
+          46.684442
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Neuville de Poitou (SDIS 86 - Vienne)",
+        "description": "1 VSAV\n1 FPT\n1 CCF\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "sAQts"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.330142,
+          46.820179
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Lencloître (SDIS 86 - Vienne)",
+        "description": "47 SPV\n\n1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "4aowW"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.772755,
+          46.738152
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Pleumartin (SDIS 86 - Vienne)",
+        "description": "1 VSAV\n1 FPTL\n1 CCF\n1 VTU\n1 VLHR\n1 MPR"
+      },
+      "id": "dAVw9"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.816733,
+          46.784495
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS La Roche Posay (SDIS 86 - Vienne)",
+        "description": "1 VSAV\n1 FPTL\n1 VTU\n1 VL"
+      },
+      "id": "XUSGo"
     },
     {
       "type": "Feature",
