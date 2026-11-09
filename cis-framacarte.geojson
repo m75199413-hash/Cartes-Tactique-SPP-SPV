@@ -34527,6 +34527,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          0.72145,
+          45.874234
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Chabanais (SDIS 16 - Charente)",
+        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 VTP\n1 VTU\n1 VL\n1 BRS\n1 MPR"
+      },
+      "id": "cyzng"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           0.031843,
@@ -34742,16 +34757,46 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          0.72145,
-          45.874234
+          0.582399,
+          45.884601
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Chabanais (SDIS 16 - Charente)",
-        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 VTP\n1 VTU\n1 VL\n1 BRS\n1 MPR"
+        "name": "CIS Roumazières Loubert (SDIS 16 - Charente)",
+        "description": "1 VSAV\n1 VPA\n1 CCR\n1 CCF\n1 VLHR\n1 MPR"
       },
-      "id": "cyzng"
+      "id": "JJPw4"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.010353,
+          45.888627
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Aigre (SDIS 16 - Charente)",
+        "description": "2 VSAV\n1 CCR\n1 CCF\n1 CCGC\n1 VTU\n1 VL"
+      },
+      "id": "c2yxg"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.204449,
+          46.030402
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Ruffec (SDIS 16 - Charente)",
+        "description": "2 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 CCFS\n1 VTU\n1 VTP\n1 VLHR\n2 VL\n1 BRS\n1 MPR"
+      },
+      "id": "l518l"
     },
     {
       "type": "Feature",
@@ -35632,6 +35677,36 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          2.921752,
+          46.82733
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Sancoins (SDIS 18 - Cher)",
+        "description": "33 SPV\n\n650 interventions annuelles\n\n2 VSAV\n1 CCRSR\n1 EPS30\n1 CCFS\n1 VTU\n1 VL\n1 BRS\n1 MPR"
+      },
+      "id": "GtEef"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          1.470258,
+          45.256321
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Allassac (SDIS 19 - Corrèze)",
+        "description": "1 VSAV\n1 VSRL\n1 FPT\n1 CCF\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "uT9jH"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           1.938679,
@@ -35673,6 +35748,21 @@
         "description": "600 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 EPS\n1 CCR\n1 VTU\n1 VLCG\n1 VLTT\n1 BLS\n1 MPR"
       },
       "id": "aeKhD"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          1.521864,
+          45.221778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Donzenac (SDIS 19 - Corrèze)",
+        "description": "1 VSAV\n1 FPT\n1 CCF\n1 VTU\n2 VL"
+      },
+      "id": "xkcXZ"
     },
     {
       "type": "Feature",
@@ -35753,6 +35843,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          1.412719,
+          45.250225
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Objat (SDIS 19 - Corrèze)",
+        "description": "700 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
+      },
+      "id": "Vsj55"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           2.098539,
           45.140368
         ],
@@ -35798,46 +35903,16 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          1.412719,
-          45.250225
+          2.461646,
+          45.658463
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Objat (SDIS 19 - Corrèze)",
-        "description": "700 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
+        "name": "CIS Eygurande (SDIS 19 - Corrèze)",
+        "description": "30 SPV\n\n1 VSAV\n1 VSRM\n1 CCR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 BRS\n1 MPR"
       },
-      "id": "Vsj55"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          1.470258,
-          45.256321
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Allassac (SDIS 19 - Corrèze)",
-        "description": "1 VSAV\n1 VSRL\n1 FPT\n1 CCF\n1 VTU\n1 VL\n1 MPR"
-      },
-      "id": "uT9jH"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          1.521864,
-          45.221778
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Donzenac (SDIS 19 - Corrèze)",
-        "description": "1 VSAV\n1 FPT\n1 CCF\n1 VTU\n2 VL"
-      },
-      "id": "xkcXZ"
+      "id": "zo4jp"
     },
     {
       "type": "Feature",
@@ -44382,6 +44457,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          1.045997,
+          46.810149
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Martizay (SDIS 36 - Indre)",
+        "description": "1 VSAV\n1 CCR\n1 CCF\n1 CCFL\n1 VTUB\n1 VLHR\n1 VL\n1 MPR"
+      },
+      "id": "pLoJN"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           1.207187,
@@ -44473,6 +44563,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          1.745796,
+          46.544089
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CPI Cluis (SDIS 36 - Indre)",
+        "description": "1 CCRL\n1 VL"
+      },
+      "id": "FygqG"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           1.859136,
           46.886132
         ],
@@ -44552,31 +44657,46 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          1.745796,
-          46.544089
+          1.610838,
+          46.973181
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CPI Cluis (SDIS 36 - Indre)",
-        "description": "1 CCRL\n1 VL"
+        "name": "CIS Levroux (SDIS 36 - Indre)",
+        "description": "1 VSAV\n1 VSR\n1 FPT\n1 EPS\n1 CCF\n1 VTU\n1 VL\n1 MPR"
       },
-      "id": "FygqG"
+      "id": "gkTT3"
     },
     {
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          1.045997,
-          46.810149
+          1.726645,
+          46.954781
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Martizay (SDIS 36 - Indre)",
-        "description": "1 VSAV\n1 CCR\n1 CCF\n1 CCFL\n1 VTUB\n1 VLHR\n1 VL\n1 MPR"
+        "name": "CPI Brion (SDIS 36 - Indre)",
+        "description": "1 CCFL\n1 VTU\n1 MPR"
       },
-      "id": "pLoJN"
+      "id": "rtesI"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          1.581677,
+          47.054906
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CPI Baudres (SDIS 36 - Indre)",
+        "description": "1 CCRL\n1 VL\n1 MPR"
+      },
+      "id": "rv5qv"
     },
     {
       "type": "Feature",
@@ -47257,6 +47377,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          0.896335,
+          47.979531
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mondoubleau (SDIS 41 - Loir et Cher)",
+        "description": "19 SPV\n\n500 interventions annuelles\n\n1 VSAV\n1 FPT\n1 CCF\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "3uJ6k"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           0.87925,
           47.759219
         ],
@@ -47331,6 +47466,21 @@
         "description": "5 SPP\n40 SPV\n\n1 050 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 EPS32\n2 CCF4\n1 CCFS10\n2 VLU\n1 VLTT\n1 BLS\n1 VLTU"
       },
       "id": "c1ODc"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.806251,
+          47.878593
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Savigny sur Braye (SDIS 41 - Loir et Cher)",
+        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLHR\n1 MPR"
+      },
+      "id": "flsJQ"
     },
     {
       "type": "Feature",
@@ -47617,31 +47767,16 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          0.896335,
-          47.979531
+          1.863867,
+          47.268273
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Mondoubleau (SDIS 41 - Loir et Cher)",
-        "description": "19 SPV\n\n500 interventions annuelles\n\n1 VSAV\n1 FPT\n1 CCF\n1 VTU\n1 VL\n1 MPR"
+        "name": "CIS Mennetou sur Cher (SDIS 41 - Loire et Cher)",
+        "description": "25 SPV\n\n500 interventions annuelles\n\n1 VSAV\n1 FPTSR\n1 CCF\n1 VLHRTU\n1 VL\n1 BRS\n1 MPR"
       },
-      "id": "3uJ6k"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.806251,
-          47.878593
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Savigny sur Braye (SDIS 41 - Loir et Cher)",
-        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VLHR\n1 MPR"
-      },
-      "id": "flsJQ"
+      "id": "ORRZi"
     },
     {
       "type": "Feature",
@@ -54021,6 +54156,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          -0.825434,
+          48.079039
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint-Berthevin (SDIS 53 - Mayenne)",
+        "description": "42 SPV dont 5 SSSM\n\n942 interventions en 2025\n\n2 VSAV\n1 FSR\n1 FPT\n1 CCF\n1 PCM\n1 VTU\n1 VLS\n1 VL"
+      },
+      "id": "TzqSH"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           -0.43896,
           47.785653
         ],
@@ -54036,6 +54186,36 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          -0.361047,
+          48.100009
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Sainte Suzanne (SDIS 53 - Mayenne)",
+        "description": "25 SPV\n\n420 interventions en 2025\n\n1 VSAV\n1 CCR\n1 DATT\n1 VTUB\n1 VL"
+      },
+      "id": "W6gll"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.475674,
+          48.04366
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Vaiges (SDIS 53 - Mayenne)",
+        "description": "23 SPV\n\n245 interventions en 2024\n\n1 VSAV\n1 FPTSR\n1 CCGC-LC\n1 VTU\n1 VL"
+      },
+      "id": "r3Lw9"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           -0.278327,
           48.342994
         ],
@@ -54046,6 +54226,21 @@
         "description": "31 SPV\n\n793 interventions en 2025\n\n1 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 VTU\n1 VL"
       },
       "id": "kyMTQ"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.675638,
+          47.920627
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Villiers Charlemagne (SDIS 53 - Mayenne)",
+        "description": "1 VSAV\n1 CCR\n1 VTU\n1 VL"
+      },
+      "id": "Uzg7N"
     },
     {
       "type": "Feature",
@@ -54108,61 +54303,16 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          -0.361047,
-          48.100009
+          -0.698705,
+          47.835067
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Sainte Suzanne (SDIS 53 - Mayenne)",
-        "description": "25 SPV\n\n420 interventions en 2025\n\n1 VSAV\n1 CCR\n1 DATT\n1 VTUB\n1 VL"
+        "name": "CSP Château Gontier sur Mayenne (SDIS 53 - Mayenne)",
+        "description": "13 SPP\n82 SPV dont 12 ISP\n\n1 750 interventions annuelles\n\n3 VSAV\n1 VSRM\n1 VLI\n1 FPTL\n1 FPT\n1 EPS\n1 CCF4\n1 CCR\n1 VTP\n1 VTU\n1 VLCG\n3 VL\n2 BRS\n1 RGE\n1 RBAR\n1 MPR"
       },
-      "id": "W6gll"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -0.475674,
-          48.04366
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Vaiges (SDIS 53 - Mayenne)",
-        "description": "23 SPV\n\n245 interventions en 2024\n\n1 VSAV\n1 FPTSR\n1 CCGC-LC\n1 VTU\n1 VL"
-      },
-      "id": "r3Lw9"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -0.675638,
-          47.920627
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Villiers Charlemagne (SDIS 53 - Mayenne)",
-        "description": "1 VSAV\n1 CCR\n1 VTU\n1 VL"
-      },
-      "id": "Uzg7N"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -0.825434,
-          48.079039
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Saint-Berthevin (SDIS 53 - Mayenne)",
-        "description": "42 SPV dont 5 SSSM\n\n942 interventions en 2025\n\n2 VSAV\n1 FSR\n1 FPT\n1 CCF\n1 PCM\n1 VTU\n1 VLS\n1 VL"
-      },
-      "id": "TzqSH"
+      "id": "ys4DJ"
     },
     {
       "type": "Feature",
@@ -58985,6 +59135,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          2.755637,
+          45.766984
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Gelles (SDIS 63 - Puy de Dôme)",
+        "description": "27 SPV\n\n182 interventions en 2025\n\n1 VSAV\n1 VSRL\n1 CCR\n1 VTU\n1 VLHR"
+      },
+      "id": "qvCZH"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           2.475255,
           45.809381
         ],
@@ -59205,6 +59370,21 @@
         "description": "1 VSAV\n1 CCR\n1 CCGC\n1 VTU\n1 VL"
       },
       "id": "qTP5z"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          2.820139,
+          46.030908
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Gervais d'Auvergne (SDIS 63 - Puy de Dôme)",
+        "description": "1 VSAV\n1 FPTHR\n1 VTU\n1 VL"
+      },
+      "id": "RJy2Z"
     },
     {
       "type": "Feature",
@@ -59548,31 +59728,16 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          2.820139,
-          46.030908
+          2.539001,
+          45.612953
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Saint Gervais d'Auvergne (SDIS 63 - Puy de Dôme)",
-        "description": "1 VSAV\n1 FPTHR\n1 VTU\n1 VL"
+        "name": "CIS Messeix (SDIS 63 - Puy de Dôme)",
+        "description": "20 SPV\n\n200 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
       },
-      "id": "RJy2Z"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          2.755637,
-          45.766984
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Gelles (SDIS 63 - Puy de Dôme)",
-        "description": "27 SPV\n\n182 interventions en 2025\n\n1 VSAV\n1 VSRL\n1 CCR\n1 VTU\n1 VLHR"
-      },
-      "id": "qvCZH"
+      "id": "TmFVL"
     },
     {
       "type": "Feature",
@@ -69360,6 +69525,36 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          0.816733,
+          46.784495
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS La Roche Posay (SDIS 86 - Vienne)",
+        "description": "1 VSAV\n1 FPTL\n1 VTU\n1 VL"
+      },
+      "id": "XUSGo"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.330142,
+          46.820179
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Lencloître (SDIS 86 - Vienne)",
+        "description": "47 SPV\n\n1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "4aowW"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           0.605503,
           46.976409
         ],
@@ -69370,6 +69565,36 @@
         "description": "1 VSAV\n1 FPT\n1 CCF\n1 VTU\n1 VTP\n1 VL"
       },
       "id": "HKwuw"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.081625,
+          47.019939
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Loudun (SDIS 86 - Vienne)",
+        "description": "50 SPV\n\n1 000 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 CCGC\n1 DA\n1 VTP\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
+      },
+      "id": "kCBZa"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.186167,
+          46.784915
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mirebeau (SDIS 86 - Vienne)",
+        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "1aqK2"
     },
     {
       "type": "Feature",
@@ -69409,51 +69634,6 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          0.37846,
-          46.583769
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Poitiers Saint Eloi (SDIS 86 - Vienne)",
-        "description": "3 VSAV\n1 FPTLSR\n1 FPTSR\n1 EPC\n1 EPS\n2 CCF\n1 VIRT\n1 VGRIMP\n1 VPL\n1 DA\n1 VTP\n1 VTU\n1 VTUL\n1 VLCG\n2 VLR\n1 BRS\n1 MPR"
-      },
-      "id": "U2ODY"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.081625,
-          47.019939
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Loudun (SDIS 86 - Vienne)",
-        "description": "50 SPV\n\n1 000 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 CCGC\n1 DA\n1 VTP\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
-      },
-      "id": "kCBZa"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.186167,
-          46.784915
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Mirebeau (SDIS 86 - Vienne)",
-        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VL\n1 MPR"
-      },
-      "id": "1aqK2"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
           0.250003,
           46.684442
         ],
@@ -69464,21 +69644,6 @@
         "description": "1 VSAV\n1 FPT\n1 CCF\n1 VTU\n1 VL\n1 MPR"
       },
       "id": "sAQts"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          0.330142,
-          46.820179
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Lencloître (SDIS 86 - Vienne)",
-        "description": "47 SPV\n\n1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VL\n1 MPR"
-      },
-      "id": "4aowW"
     },
     {
       "type": "Feature",
@@ -69499,16 +69664,46 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          0.816733,
-          46.784495
+          0.37846,
+          46.583769
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS La Roche Posay (SDIS 86 - Vienne)",
-        "description": "1 VSAV\n1 FPTL\n1 VTU\n1 VL"
+        "name": "CIS Poitiers Saint Eloi (SDIS 86 - Vienne)",
+        "description": "3 VSAV\n1 FPTLSR\n1 FPTSR\n1 EPC\n1 EPS\n2 CCF\n1 VIRT\n1 VGRIMP\n1 VPL\n1 DA\n1 VTP\n1 VTU\n1 VTUL\n1 VLCG\n2 VLR\n1 BRS\n1 MPR"
       },
-      "id": "XUSGo"
+      "id": "U2ODY"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.406306,
+          46.374634
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Gençay (SDIS 86 - Vienne)",
+        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 CCGC\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "2VmCG"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.254091,
+          46.421973
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Vivonne (SDIS 86 - Vienne)",
+        "description": "745 interventions en 2025\n\n1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "ePDlU"
     },
     {
       "type": "Feature",
@@ -70153,6 +70348,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          6.058702,
+          48.167846
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CPI Esley (SDIS 88 - Vosges)",
+        "description": "1 VISL\n1 MPR"
+      },
+      "id": "Drx3T"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           6.707164,
           47.908266
         ],
@@ -70371,16 +70581,46 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          6.058702,
-          48.167846
+          6.130183,
+          48.302441
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CPI Esley (SDIS 88 - Vosges)",
-        "description": "1 VISL\n1 MPR"
+        "name": "CIS Mirecourt (SDIS 88 - Vosges)",
+        "description": "63 SP\n\n1 100 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 EPS\n1 CCF4\n1 PMA\n1 VTU\n2 VLU\n1 MPR"
       },
-      "id": "Drx3T"
+      "id": "UbVDi"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.143739,
+          48.347757
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CPI Ambacourt (SDIS 88 - Vosges)",
+        "description": "9 SPV\n\n1 VISL\n1 MPR"
+      },
+      "id": "2ACGe"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.050012,
+          48.226359
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CPI Remoncourt (SDIS 88 - Vosges)",
+        "description": "1 CCRL\n1 VL\n1 MPR"
+      },
+      "id": "h86DO"
     },
     {
       "type": "Feature",
@@ -70664,7 +70904,7 @@
           "color": "DarkBlue"
         },
         "name": "CS Bitche (BSPP)",
-        "description": "12 500 interventions\n\n2 VSAV\n2 PSE\n1 EPA\n1 VL"
+        "description": "12 500 interventions\n\n3 VSAV\n1 PSE\n1 FPTL\n1 EPAN\n1 VL"
       },
       "id": "ExOTM"
     },
@@ -71169,6 +71409,24 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          2.343736,
+          48.837309
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "DarkBlue"
+        },
+        "name": "CS Port-Royal (BSPP)",
+        "description": "3 VSAV\n1 PSE\n1 FA\n1 EPA\n1 VID\n3 VLR\n1 VLOGC\n1 RSMG\n1 MPR"
+      },
+      "id": "DM4oT"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           2.234205,
@@ -71339,24 +71597,6 @@
         "description": "60 SPM\n\n2 VSAV\n2 FPT\n1 FPT-GC\n1 VPI\n8 CCF2\n4 CCF4\n1 VTU\n8 VLTT\n2 VL\n1 CSL\n2 MPR"
       },
       "id": "Y4Njk"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          2.343736,
-          48.837309
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "_umap_options": {
-          "color": "DarkBlue"
-        },
-        "name": "CS Port-Royal (BSPP)",
-        "description": "3 VSAV\n1 PSE\n1 FA\n1 EPA\n1 VID\n3 VLR\n1 VLOGC\n1 RSMG\n1 MPR"
-      },
-      "id": "DM4oT"
     },
     {
       "type": "Feature",
