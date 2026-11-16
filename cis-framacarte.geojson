@@ -3712,25 +3712,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.534183,
-          43.253197
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS Cogolin (SDIS 83 - Var)",
-        "description": "15 SPP\n61 SPV\n\n2 326 interventions en 2019\n\nVL ; 1 VLU ; 1 VTP ; 2 VSAV ; 1 VIPSR ; 1 VLHR ; 1 VTT ; 1 CCFL ; 2 CCFM ; 1 CCFS ; 1 DALTT ; 1 MPR"
-      },
-      "id": "UzNTE"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.626118,
           44.178688
         ]
@@ -6955,25 +6936,6 @@
         "description": "1 VSAV\n1 VPI\n1 CCF\n1 VLHR"
       },
       "id": "kwMTk"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.470363,
-          43.314433
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS La Garde Freinet (SDIS 83 - Var)",
-        "description": "24 SPV\n\n394 interventions en 2019\n\n1 VL ; 1 VLU ; 1 VSAV ; 1 VIP ; 2 VTT ; 2 CCFM ; 1 CCFS"
-      },
-      "id": "A2Njg"
     },
     {
       "type": "Feature",
@@ -26437,25 +26399,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.182307,
-          46.166338
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CSP La Rochelle – Mireuil (SDIS 17 - Charentes Maritimes)",
-        "description": "76 SPP\n40 SPV\n\n6 500 interventions annuelles\n\n3 VSAV\n1 VSRM\n1 FPTL\n1 FPT\n1 EPS\n2 CCF6\n1 DATT\n1 VLTT\n1 PCC\n2 VTU\n1 VPL\n1 VCYNO\n4 VL\n1 CSL\n1 MPR\n"
-      },
-      "id": "c5Mjk"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.442798,
           48.754562
         ]
@@ -31831,6 +31774,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          4.788854,
+          44.804711
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS La Voulte sur Rhône (SDIS 07 - Ardèche)",
+        "description": "2 VSAV\n1 VSRL\n1 FPT\n1 CCF\n1 CCGC\n1 VTU\n1 VTP\n1 VSABTT\n1 VLHR\n1 VL\n1 MPR"
+      },
+      "id": "itxjY"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           4.575677,
           44.985579
         ],
@@ -31841,6 +31799,21 @@
         "description": "21 SPV\n\n1 VSAV\n1 VSRL\n1 CCR\n1 VTU\n1 VLHR\n1 VL"
       },
       "id": "Byj39"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.748454,
+          44.751259
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Le Pouzin (SDIS 07 - Ardèche)",
+        "description": "1 VSAV\n1 FPTL\n1 CCF\n1 VTU\n1 VL"
+      },
+      "id": "F8p5D"
     },
     {
       "type": "Feature",
@@ -31950,6 +31923,36 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          4.58676,
+          45.223047
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Val de Cance (SDIS 07 - Ardèche)",
+        "description": "1 VSAV\n1 CCR\n2 CCF\n1 VTU\n1 VLHR\n1 MPR\n1 MPR"
+      },
+      "id": "CZQEF"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.362795,
+          44.667531
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Vals les Bains (SDIS 07 - Ardèche)",
+        "description": "55 SPV\n\n1 200 interventions annuelles\n\n1 VSAV\n1 VSRL\n1 FPTL\n2 CCF\n1 CCFS\n1 VBD\n1 VTU\n1 VLHR\n2 VL\n1 MPR"
+      },
+      "id": "AlsQF"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           4.689682,
@@ -32000,61 +32003,46 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          4.58676,
-          45.223047
+          4.209652,
+          44.711455
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Val de Cance (SDIS 07 - Ardèche)",
-        "description": "1 VSAV\n1 CCR\n2 CCF\n1 VTU\n1 VLHR\n1 MPR\n1 MPR"
+        "name": "CIS Montpezat sous Bauzon (SDIS 07 - Ardèche)",
+        "description": "1 VSAV\n2 CCF\n1 VLHR"
       },
-      "id": "CZQEF"
+      "id": "sttSh"
     },
     {
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          4.788854,
-          44.804711
+          4.095562,
+          44.755249
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS La Voulte sur Rhône (SDIS 07 - Ardèche)",
-        "description": "2 VSAV\n1 VSRL\n1 FPT\n1 CCF\n1 CCGC\n1 VTU\n1 VTP\n1 VSABTT\n1 VLHR\n1 VL\n1 MPR"
+        "name": "CIS Saint Cirgues en Montagne (SDIS 07 - Aredèche)",
+        "description": "1 VSAV\n1 CCFU\n1 VTP\n1 VLHR"
       },
-      "id": "itxjY"
+      "id": "gVjT4"
     },
     {
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          4.748454,
-          44.751259
+          4.16384,
+          44.667387
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Le Pouzin (SDIS 07 - Ardèche)",
-        "description": "1 VSAV\n1 FPTL\n1 CCF\n1 VTU\n1 VL"
+        "name": "CPI Barnas (SDIS 07 - Ardèche)",
+        "description": "10 SPV\n\n1 VPIHR\n1 VL"
       },
-      "id": "F8p5D"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          4.362795,
-          44.667531
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Vals les Bains (SDIS 07 - Ardèche)",
-        "description": "55 SPV\n\n1 200 interventions annuelles\n\n1 VSAV\n1 VSRL\n1 FPTL\n2 CCF\n1 CCFS\n1 VBD\n1 VTU\n1 VLHR\n2 VL\n1 MPR"
-      },
-      "id": "AlsQF"
+      "id": "mcWQt"
     },
     {
       "type": "Feature",
@@ -33090,6 +33078,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          4.428681,
+          43.457701
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Les Saintes-Maries de la Mer (SDIS 13 - Bouches du Rhône)",
+        "description": "61 SP\n\n927 interventions en 2024\n\n2 VSAV\n1 VSAVTT\n1 CCR\n2 CCF\n2 CCGC\n1 VTU\n2 VLHR\n2 VL\n1 BRS\n1 CSL"
+      },
+      "id": "KzqbT"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           5.500057,
@@ -33249,16 +33252,16 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          4.428681,
-          43.457701
+          5.710788,
+          43.273375
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Les Saintes-Maries de la Mer (SDIS 13 - Bouches du Rhône)",
-        "description": "61 SP\n\n927 interventions en 2024\n\n2 VSAV\n1 VSAVTT\n1 CCR\n2 CCF\n2 CCGC\n1 VTU\n2 VLHR\n2 VL\n1 BRS\n1 CSL"
+        "name": "CIS Cuges les Pins (SDIS 13 - Bouches du Rhône)",
+        "description": "48 SPV\n\n900 interventions annuelles\n\n1 VSAV\n1 CCRSR\n2 CCF\n1 VTU\n1 VLTT\n1 VLU"
       },
-      "id": "KzqbT"
+      "id": "7eeOT"
     },
     {
       "type": "Feature",
@@ -34802,6 +34805,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          -0.298412,
+          45.525414
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Archiac (SDIS 17 - Charente Maritime)",
+        "description": "19 SPV\n\n1 VSAV\n1 FPTSR\n2 CCF\n1 VTUHR\n1 VLHR\n1 MPR"
+      },
+      "id": "ymW32"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           -0.351112,
           46.022007
         ],
@@ -34932,6 +34950,21 @@
         "description": "2 VSAV\n1 FPTSR\n2 CCF\n1 VTU\n1 VLHR\n1 VL"
       },
       "id": "zZaXG"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.186059,
+          45.21689
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Montguyon (SDIS 17 - Charente Maritime)",
+        "description": "1 VSAV\n1 FPTSR\n1 BEA\n2 CCF6\n1 VTUHR\n1 VLHR\n1 VL\n1 MPR"
+      },
+      "id": "81xe1"
     },
     {
       "type": "Feature",
@@ -35121,31 +35154,35 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          -0.186059,
-          45.21689
+          -1.151333,
+          46.178817
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Montguyon (SDIS 17 - Charente Maritime)",
-        "description": "1 VSAV\n1 FPTSR\n1 BEA\n2 CCF6\n1 VTUHR\n1 VLHR\n1 VL\n1 MPR"
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CSP La Rochelle – Lagord (SDIS 17 - Charentes Maritimes)",
+        "description": "65 SPP\n75 SPV\n\n6 800 interventions annuelles\n\n3 VSAV\n1 VSRM\n1 FPTL\n1 FPT\n1 EPS\n2 CCF6\n1 DATT\n1 VLTT\n1 PCC\n2 VTU\n1 VPL\n1 VCYNO\n4 VL\n1 CSL\n1 MPR\n"
       },
-      "id": "81xe1"
+      "id": "c5Mjk"
     },
     {
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          -0.298412,
-          45.525414
+          -1.119211,
+          46.157467
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Archiac (SDIS 17 - Charente Maritime)",
-        "description": "19 SPV\n\n1 VSAV\n1 FPTSR\n2 CCF\n1 VTUHR\n1 VLHR\n1 MPR"
+        "name": "CSP La Rochelle - Villeneuve (SDIS 17 - Charente Maritime)",
+        "description": "2 VSAV\n2 FPT\n1 EPS\n2 CCF4\n2 VPCE\n1 CERT\n1 CEEM\n1 CEAR\n1 VTU\n1 VLHR\n2 VL\n1 VLC\n1 MPR\n1 BRS"
       },
-      "id": "ymW32"
+      "id": "lE9yc"
     },
     {
       "type": "Feature",
@@ -35768,6 +35805,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          2.461646,
+          45.658463
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Eygurande (SDIS 19 - Corrèze)",
+        "description": "30 SPV\n\n1 VSAV\n1 VSRM\n1 CCR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 BRS\n1 MPR"
+      },
+      "id": "zo4jp"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           1.319861,
           45.323351
         ],
@@ -35903,16 +35955,31 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          2.461646,
-          45.658463
+          1.714962,
+          45.365038
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Eygurande (SDIS 19 - Corrèze)",
-        "description": "30 SPV\n\n1 VSAV\n1 VSRM\n1 CCR\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 BRS\n1 MPR"
+        "name": "CIS Seilhac (SDIS 19 - Corrèze)",
+        "description": "35 SPV\n\n326 interventions en 2024\n\n1 VSAV\n1 FPT\n1 CCF\n1 VTU\n1 VLHR\n1 VL"
       },
-      "id": "zo4jp"
+      "id": "wCzap"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          2.267518,
+          45.382477
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Neuvic (SDIS 19 - Corrèze)",
+        "description": "360 interventions annuelles\n\n1 VSAV\n1 CCFA\n1 VTU\n1 VLTT\n1 VL\n1 BRS\n1 MPR"
+      },
+      "id": "hjdnC"
     },
     {
       "type": "Feature",
@@ -36808,6 +36875,25 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          -2.148943,
+          48.573944
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS Ebihens (SDIS 22 - Côtes d'Armor)",
+        "description": "30 SPV\n\n1 VSAV\n1 FPTL\n1 VTU\n1 VLHR\n1 VL\n1 CSL"
+      },
+      "id": "tXRTd"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           -2.68472,
@@ -37195,6 +37281,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          -2.064743,
+          48.456688
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CSP Dinan (SDIS 22 - Côtes d'Armor)",
+        "description": "36 SPP\n91 SPV\n\n3 500 interventions annuelles\n\n3 VSAV\n1 FSR\n1 FPTL\n1 FPT\n1 EPC\n1 ESP\n1 CCF\n1 CCFS\n1 VTU\n1 VLHR\n1 VLI\n2 VL\n1 VLC\n1 CSL\n1 MPR"
+      },
+      "id": "4DWRJ"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           -2.497008,
@@ -37229,40 +37330,6 @@
         "description": "80 SPP\n40 SPV\n\n7 200 interventions en 2025\n\n3 VSAV \n1 FPTSR\n1 FPT\n1 CCF \n1 EPS32 \n1 VPCE \n1 CEMO \n1 CELP \n1 VIRT \n2 VTUTP \n1 VPL \n1 CSL \n1 VLTT \n1 VLRHR \n2 VL"
       },
       "id": "gzMDU"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -2.064743,
-          48.456688
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CSP Dinan (SDIS 22 - Côtes d'Armor)",
-        "description": "36 SPP\n91 SPV\n\n3 500 interventions annuelles\n\n3 VSAV\n1 FSR\n1 FPTL\n1 FPT\n1 EPC\n1 ESP\n1 CCF\n1 CCFS\n1 VTU\n1 VLHR\n1 VLI\n2 VL\n1 VLC\n1 CSL\n1 MPR"
-      },
-      "id": "4DWRJ"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -2.148943,
-          48.573944
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS Ebihens (SDIS 22 - Côtes d'Armor)",
-        "description": "30 SPV\n\n1 VSAV\n1 FPTL\n1 VLU\n1 VLHR"
-      },
-      "id": "tXRTd"
     },
     {
       "type": "Feature",
@@ -51409,6 +51476,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          3.340734,
+          44.864271
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Le Malzieu (SDIS 48 - Lozère)",
+        "description": "1 VSAV\n1 CCFU\n2 VLTT"
+      },
+      "id": "Zdfig"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           3.290555,
           44.564291
         ],
@@ -51453,6 +51535,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          3.476851,
+          44.637422
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Rieutort de Randon (SDIS 48 - Lozère)",
+        "description": "1 VSAV\n1 CCFU\n1 CCGC\n1 DAHR\n2 VLTT\n1 MPR"
+      },
+      "id": "grvTO"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           3.273196,
@@ -51461,7 +51558,7 @@
       },
       "properties": {
         "name": "CIS Saint Chély d'Apcher (SDIS 48 - Lozère)",
-        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 CCGC\n1 VTU\n1 FC\n1 VLTT"
+        "description": "1 VSAV\n1 FPTSR\n2 CCF\n1 CCGC\n1 VTU\n1 VLPS HR\n1 VTP\n1 VLTT\n1 VL"
       },
       "id": "cwNDA"
     },
@@ -51586,16 +51683,16 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          3.340734,
-          44.864271
+          3.387592,
+          44.704089
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Le Malzieu (SDIS 48 - Lozère)",
+        "name": "CIS Serverette (SDIS 48 - Lozère)",
         "description": "1 VSAV\n1 CCFU\n2 VLTT"
       },
-      "id": "Zdfig"
+      "id": "w8bYI"
     },
     {
       "type": "Feature",
@@ -66599,7 +66696,7 @@
           "labelInteractive": true
         },
         "name": "CIS Bressuire (SDIS 79 - Deux Sèvres)",
-        "description": "20 SPP\n50 SPV\n\n1 500 interventions annuelles\n\n3 VSAV\n1 FPTSR\n1 FMOGP\n1 CCR\n1 EPS\n1 CCF\n1 VTURT\n1 VLU"
+        "description": "20 SPP\n50 SPV\n\n1 500 interventions annuelles\n\n3 VSAV\n1 FPTSR\n1 FMOGP\n1 CCR\n1 EPS\n1 CCF\n1 VTURT\n1 VLU\n1 VLC\n1 MPR"
       },
       "id": "gyMDc"
     },
@@ -67981,6 +68078,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          6.239339,
+          43.144679
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS La Londe les Maures (SDIS 83 - Var)",
+        "description": "2 VSAV\n1 FPT\n2 CCF\n2 VLTT\n1 VLU\n1 MPR"
+      },
+      "id": "qoQn7"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           5.7976,
@@ -68205,6 +68317,59 @@
         "description": "2 VSAV\n1 FPTL\n10 CCF\n1 CCGC\n3 VLHR"
       },
       "id": "EtVo7"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.534891,
+          43.268389
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS Cogolin-Grimaud (SDIS 83 - Var)",
+        "description": "15 SPP\n61 SPV\n\n2 326 interventions en 2019\n\n2 VSAV\n1 FPTLSR\n2 CCF\n1 CCFS\n1 CCFL\n1 DALHR\n1 VTP\n1 VLHR\n1 VLTT\n2 VL\n1 MPR"
+      },
+      "id": "UzNTE"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.470363,
+          43.314433
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS La Garde Freinet (SDIS 83 - Var)",
+        "description": "24 SPV\n\n394 interventions en 2019\n\n1 VSAV\n1 FPTL\n2 CCF\n1 CCFS\n2 VLTT\n2 VL"
+      },
+      "id": "A2Njg"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.523336,
+          43.172053
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Cavalaire sur Mer (SDIS 83 - Var)",
+        "description": "1 VSAV\n1 VIPSR\n2 CCF\n1 CCFL\n1 PCM TT\n1 VLCG HR\n2 VL\n1 VLTT"
+      },
+      "id": "P8OTE"
     },
     {
       "type": "Feature",
@@ -68795,6 +68960,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          -1.348915,
+          46.829274
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS La Copechanière (SDIS 85 - Vendée)",
+        "description": "30 SPV\n\n350 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD"
+      },
+      "id": "gmApd"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           -1.832029,
@@ -68836,6 +69016,21 @@
         "description": "30 SPV\n\n230 interventions annuelles\n\n1 VSAV\n1 CCR\n1 PMA\n1 VLOD"
       },
       "id": "M2MDc"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.506747,
+          46.770947
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Le Poiré sur Vie (SDIS 85 - Vendée)",
+        "description": "41 SPV\n\n600 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD"
+      },
+      "id": "bB0th"
     },
     {
       "type": "Feature",
@@ -68934,6 +69129,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          -1.209333,
+          46.525548
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mareuil sur Lay (SDIS 85 - Vendée)",
+        "description": "1 VSAV\n1 CCR\n1 VLOD\n1 MPR"
+      },
+      "id": "KCmwt"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           -1.307958,
@@ -68964,6 +69174,21 @@
         "description": "47 SPV\n\n430 interventions annuelles\n\n1 VSAV\n1 VSRL\n1 FPTC\n1 CCF\n1 VTU\n1 VLOD"
       },
       "id": "MxNTI"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.066167,
+          46.786575
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mouchamps (SDIS 85 - Vendée)",
+        "description": "1 VSAV\n1 VSRL\n1 FPTL\n1 CCR\n1 CCF\n1 VLOD\n1 MPR"
+      },
+      "id": "PZnd5"
     },
     {
       "type": "Feature",
@@ -69013,6 +69238,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          -1.509081,
+          46.574045
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Nieul le Dolent (SDIS 85 - Vendée)",
+        "description": "30 SPV\n\n450 interventions annuelles\n\n2 VSAV\n1 CCR\n1 VLOD\n1 MPR"
+      },
+      "id": "vR9sy"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           -0.831313,
@@ -69054,6 +69294,36 @@
         "description": "34 SPV\n\n324 interventions en 2023\n\n1 VSAV\n1 CCR\n1 VLOD"
       },
       "id": "QwMjI"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.319041,
+          46.595341
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Florent des Bois (SDIS 85 - Vendée)",
+        "description": "1 VSAV\n1 CCR\n1 VLOD"
+      },
+      "id": "ruV2f"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.175387,
+          46.853444
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Fulgent (SDIS 85 - Vendée)",
+        "description": "37 SPV\n\n370 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD\n1 MPR"
+      },
+      "id": "Sfwk0"
     },
     {
       "type": "Feature",
@@ -69104,6 +69374,36 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          -0.895193,
+          46.947644
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Laurent sur Sèvre (SDIS 85 - Vendée)",
+        "description": "1 VSAV\n1 CCR\n1 VLOD\n1 MPR"
+      },
+      "id": "4w0tE"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.186738,
+          46.723492
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Martin des Noyers (SDIS 85 - Vendée)",
+        "description": "28 SPV\n\n250 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD"
+      },
+      "id": "qEWq4"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           -1.246439,
           46.350857
         ],
@@ -69144,6 +69444,21 @@
         "description": "30 SPV\n\n300 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD"
       },
       "id": "c5MDU"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.115005,
+          46.74016
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Sainte Cécile (SDIS 85 - Vendée)",
+        "description": "1 VSAV\n1 CCR\n1 VLOD"
+      },
+      "id": "OpnPz"
     },
     {
       "type": "Feature",
@@ -69258,24 +69573,9 @@
           "labelInteractive": true
         },
         "name": "CS Les Herbiers (SDIS 85 - Vendée)",
-        "description": "26 SPP\n57 SPV\n\n1 592 interventions en 2025\n\n3 VSAV dont 1 RD\n1 VSRM\n1 FPT\n1 FPTL\n1 EPC30 \n1 CCGC\n1 VTU\n1 DA 2000 + MPRGP\n1 CCF 4000\n1 VLHR\n1 VRCB \n2 VL \n1 BRS"
+        "description": "26 SPP\n57 SPV\n\n1 592 interventions en 2025\n\n3 VSAV dont 1 RD\n1 VSRM\n1 FPT\n1 FPTL\n1 EPC30\n1 CCF4\n1 CCGC\n1 VTU\n1 DA 2000\n1 VLHR\n1 VRCB \n2 VL \n1 BRS\n1 MPRGP"
       },
       "id": "UoAjx"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.788277,
-          46.504718
-        ]
-      },
-      "properties": {
-        "name": "CSP Les Sables d'Olonne (SDIS 85 - Vendée)",
-        "description": "50 SPP\n67 SPV\n\n4 364 interventions en 2025\n\n4 VSAV\n1 VSRM\n1 FPTC\n1 FPT\n1 EPC32\n1 VIRT\n1 VTU\n1 VLHR\n1 CCF\n1 CCGC\n1 VPCE\n1 CEDA\n1 CEEM\n1 CEPLA\n1 CEBARRAGE\n1 VPL\n2 BLS\n1 VLCG\n1 VLC\n4 VLOD\n1 MPRGP"
-      },
-      "id": "GUWVe"
     },
     {
       "type": "Feature",
@@ -69299,152 +69599,17 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
         "coordinates": [
-          -1.506747,
-          46.770947
-        ],
-        "type": "Point"
+          -1.788277,
+          46.504718
+        ]
       },
       "properties": {
-        "name": "CIS Le Poiré sur Vie (SDIS 85 - Vendée)",
-        "description": "41 SPV\n\n600 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD"
+        "name": "CSP Les Sables d'Olonne (SDIS 85 - Vendée)",
+        "description": "50 SPP\n67 SPV\n\n4 364 interventions en 2025\n\n4 VSAV\n1 VSRM\n1 FPTC\n1 FPT\n1 EPC32\n1 VIRT\n1 VTU\n1 VLHR\n1 CCF\n1 CCGC\n1 VPCE\n1 CEDA\n1 CEEM\n1 CEPLA\n1 CEBARRAGE\n1 VPL\n2 BLS\n1 VLCG\n1 VLC\n4 VLOD\n1 MPRGP"
       },
-      "id": "bB0th"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -1.348915,
-          46.829274
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS La Copechanière (SDIS 85 - Vendée)",
-        "description": "30 SPV\n\n350 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD"
-      },
-      "id": "gmApd"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -1.319041,
-          46.595341
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Saint Florent des Bois (SDIS 85 - Vendée)",
-        "description": "1 VSAV\n1 CCR\n1 VLOD"
-      },
-      "id": "ruV2f"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -1.509081,
-          46.574045
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Nieul le Dolent (SDIS 85 - Vendée)",
-        "description": "30 SPV\n\n450 interventions annuelles\n\n2 VSAV\n1 CCR\n1 VLOD\n1 MPR"
-      },
-      "id": "vR9sy"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -1.209333,
-          46.525548
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Mareuil sur Lay (SDIS 85 - Vendée)",
-        "description": "1 VSAV\n1 CCR\n1 VLOD\n1 MPR"
-      },
-      "id": "KCmwt"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -1.186738,
-          46.723492
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Saint Martin des Noyers (SDIS 85 - Vendée)",
-        "description": "28 SPV\n\n250 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD"
-      },
-      "id": "qEWq4"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -1.175387,
-          46.853444
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Saint Fulgent (SDIS 85 - Vendée)",
-        "description": "37 SPV\n\n370 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD\n1 MPR"
-      },
-      "id": "Sfwk0"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -1.115005,
-          46.74016
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Sainte Cécile (SDIS 85 - Vendée)",
-        "description": "1 VSAV\n1 CCR\n1 VLOD"
-      },
-      "id": "OpnPz"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -1.066167,
-          46.786575
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Mouchamps (SDIS 85 - Vendée)",
-        "description": "1 VSAV\n1 VSRL\n1 FPTL\n1 CCR\n1 CCF\n1 VLOD\n1 MPR"
-      },
-      "id": "PZnd5"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          -0.895193,
-          46.947644
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Saint Laurent sur Sèvre (SDIS 85 - Vendée)",
-        "description": "1 VSAV\n1 CCR\n1 VLOD\n1 MPR"
-      },
-      "id": "4w0tE"
+      "id": "GUWVe"
     },
     {
       "type": "Feature",
@@ -69505,6 +69670,21 @@
         "description": "613 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
       },
       "id": "UZKdK"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.406306,
+          46.374634
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Gençay (SDIS 86 - Vienne)",
+        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 CCGC\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "2VmCG"
     },
     {
       "type": "Feature",
@@ -69679,21 +69859,6 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          0.406306,
-          46.374634
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Gençay (SDIS 86 - Vienne)",
-        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 CCGC\n1 VTU\n1 VL\n1 MPR"
-      },
-      "id": "2VmCG"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
           0.254091,
           46.421973
         ],
@@ -69704,6 +69869,36 @@
         "description": "745 interventions en 2025\n\n1 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n1 VL\n1 MPR"
       },
       "id": "ePDlU"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.873778,
+          46.43646
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Montmorillon (SDIS 86 - Vienne)",
+        "description": "40 SPV\n\n800 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 CCGC\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
+      },
+      "id": "1qfeP"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.720656,
+          46.397699
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Lussac les Châteaux (SDIS 86 - Vienne)",
+        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 DA\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "dhMKo"
     },
     {
       "type": "Feature",
