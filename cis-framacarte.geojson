@@ -26190,25 +26190,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.466377,
-          49.247733
-        ]
-      },
-      "properties": {
-        "name": "CSP Creil (SDIS 60 - Oise)",
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "description": "5 000 interventions annuelles\n\n2 VSAV\n1 FSR\n2 FPT\n1 BEA\n1 CCF4\n1 DATT\n2 VTU\n1 VGRIMP\n1 VIRT\n1 VPL\n1 PCM\n1 VLTT GRIMP\n4 VL\n1 MPR\n1 CSL\n1 VPCE\n1 CEEM\n1 CESD"
-      },
-      "id": "YwMjY"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.218664,
           44.08337
         ]
@@ -32906,6 +32887,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.897301,
+          44.047962
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS Saint-Rome de Tarn (SDIS 12 - Aveyron)",
+        "description": "25 SPV dont 5 SSSM\n\n140 interventions annuelles\n\n1\tVSAV\n1\tVID\n1\tVL\n2\tCCF4\n1\tCSL\n1\tMPR"
+      },
+      "id": "IzNzY"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.219131,
           44.560027
         ]
@@ -32942,21 +32942,17 @@
     {
       "type": "Feature",
       "geometry": {
-        "type": "Point",
         "coordinates": [
-          2.897301,
-          44.047962
-        ]
+          2.926172,
+          44.590429
+        ],
+        "type": "Point"
       },
       "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS Saint-Rome de Tarn (SDIS 12 - Aveyron)",
-        "description": "25 SPV dont 5 SSSM\n\n140 interventions annuelles\n\n1\tVSAV\n1\tVID\n1\tVL\n2\tCCF4\n1\tCSL\n1\tMPR"
+        "name": "CIS Saint-Chély d'Aubrac (SDIS 12 - Aveyron)",
+        "description": "24 SPV dont 3 SSSM\n\n120 interventions annuelles\n\n1 VSAV\n1 CCFU\n1 VTU\n1 VL"
       },
-      "id": "IzNzY"
+      "id": "Gv9bk"
     },
     {
       "type": "Feature",
@@ -40965,6 +40961,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          4.424314,
+          43.683348
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Gilles du Gard (SDIS 30 - Gard)",
+        "description": "15 SPP\n74 SPV\n\n1 877 interventions en 2024\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS\n3 CCF\n1 CCFS\n1 VTU\n2 VLHR\n2 VL\n1 BRS\n1 MPR"
+      },
+      "id": "12q32"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           3.895506,
           44.100981
         ],
@@ -40995,16 +41006,31 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          4.424314,
-          43.683348
+          4.089199,
+          43.788167
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Saint Gilles du Gard (SDIS 30 - Gard)",
-        "description": "15 SPP\n74 SPV\n\n1 877 interventions en 2024\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS\n3 CCF\n1 CCFS\n1 VTU\n2 VLHR\n2 VL\n1 BRS\n1 MPR"
+        "name": "CIS Sommières (SDIS 30 - Gard)",
+        "description": "13 SPP\n102 SPV\n\n1 805 interventions en 2024\n\n2 VSAV\n1 VSRM\n1 VPI\n1 FPT\n1 EPA\n3 CCF\n1 VTU\n2 VLHR\n2 VL\n1 MPR"
       },
-      "id": "12q32"
+      "id": "51mcE"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.873174,
+          43.949296
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Hippolyte du Fort (SDIS 30 - Gard)",
+        "description": "9 SPP\n73 SPV\n\n1 200 interventions annuelles\n\n2 VSAV\n1 VSRL\n1 FPT\n1 EPS\n3 CCF\n1 CCGC\n1 VTU\n1 VLHR\n2 VL\n1 MPR"
+      },
+      "id": "0IKuL"
     },
     {
       "type": "Feature",
@@ -51348,7 +51374,7 @@
       },
       "properties": {
         "name": "CIS Aumont d'Aubrac (SDIS 48 - Lozère)",
-        "description": "1 VSAV\n1 FPTSR\n1 CCF\n1 CCGC\n1 VLTT"
+        "description": "1 VSAV\n1 FPTLSR\n1 CCF\n1 CCGC\n1 VLTT\n1 VL"
       },
       "id": "I3NzU"
     },
@@ -51423,7 +51449,7 @@
       },
       "properties": {
         "name": "CIS Grandrieu (SDIS 48 - Lozère)",
-        "description": "1 VSAV\n1 CCFU\n1 CCF\n1 CCGC\n1 VLTT\n1 VL"
+        "description": "190 interventions en 2025\n\n1 VSAV\n1 CCFU\n1 CCF\n1 CCGC\n1 VLTT\n1 VL"
       },
       "id": "4NDfX"
     },
@@ -51498,7 +51524,7 @@
       },
       "properties": {
         "name": "CIS Marvejols (SDIS 48 - Lozère)",
-        "description": "1 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 CCGC\n1 VTU\n2 VLTT\n2 VL"
+        "description": "624 interventions en 2024\n\n1 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 CCGC\n1 VTU\n2 VLTT\n1 VL"
       },
       "id": "MzODQ"
     },
@@ -51516,6 +51542,21 @@
         "description": "1 VSAV\n1 FPTL\n1 CCFU\n1 VTU\n1 VLHR\n1 VL"
       },
       "id": "lViXY"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.052381,
+          44.66008
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Nasbinals (SDIS 48 - Lozère)",
+        "description": "1 VSAV\n1 CCFU\n1 CCGC\n1 VLTT\n1 VLHR"
+      },
+      "id": "Ots0O"
     },
     {
       "type": "Feature",
@@ -51634,6 +51675,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          3.387592,
+          44.704089
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Serverette (SDIS 48 - Lozère)",
+        "description": "1 VSAV\n1 CCFU\n2 VLTT"
+      },
+      "id": "w8bYI"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           3.932945,
           44.432998
         ],
@@ -51678,21 +51734,6 @@
         "description": "35 SPV\n\n303 interventions en 2019\n\n1 VSAV\n1 FPTSR\n1 VTPU \n1 VLHR\n1 CCGC\n1 CCF\n1 VA GRIMP \n1 VL\n1 RGE\n1 BRS"
       },
       "id": "AxMjM"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          3.387592,
-          44.704089
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Serverette (SDIS 48 - Lozère)",
-        "description": "1 VSAV\n1 CCFU\n2 VLTT"
-      },
-      "id": "w8bYI"
     },
     {
       "type": "Feature",
@@ -53481,25 +53522,6 @@
         "description": "1 VSAV\n1 CCRL\n1 VID\n1 VL"
       },
       "id": "gxNzE"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.057898,
-          49.286133
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CPI Béthény (SDIS 51 - Marne)",
-        "description": "1 VSAV\n1 VPI\n1 VTU"
-      },
-      "id": "Y0OTY"
     },
     {
       "type": "Feature",
@@ -57788,6 +57810,40 @@
         "description": "6 686 interventions en 2022\n\n3 VSAV\n1 FSR\n1 VBS\n2 FPT\n1 BEA32\n1 CCF2\n1 VIRT\n1 VPL\n1 VGRIMP\n1 VSD\n1 DAP\n1 VLTT\n2 VTU\n3 VL\n1 VLC\n1 VGD\n1 PCM\n1 BRS\n1 BLS\n1 BPL\n1 RPO\n1 RTURBEX"
       },
       "id": "c5NjU"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.466377,
+          49.247733
+        ]
+      },
+      "properties": {
+        "name": "CSP Creil (SDIS 60 - Oise)",
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "description": "5 000 interventions annuelles\n\n2 VSAV\n1 FSR\n2 FPT\n1 FMOGP\n1 BEA\n1 CCF4\n1 FDGP\n2 VTU\n1 VGRIMP\n1 VIRT\n1 VPL\n1 VLTT GRIMP\n4 VL\n1 MPR\n1 CSL\n1 VPCE\n1 CEEM\n1 CEUSAR"
+      },
+      "id": "YwMjY"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.075871,
+          49.13489
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mareuil sur Ourcq (SDIS 60 - Oise)",
+        "description": "300 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VTU-PA\n1 VL"
+      },
+      "id": "B8Mjo"
     },
     {
       "type": "Feature",
@@ -68390,6 +68446,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          5.170033,
+          44.121637
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Bédoin (SDIS 84 - Vaucluse)",
+        "description": "1 VSAV\n1 CCR-SR\n1 CCF\n1 VTU\n1 VLHR"
+      },
+      "id": "CrMKO"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           5.307502,
           43.82527
         ],
@@ -68533,16 +68604,46 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          5.170033,
-          44.121637
+          5.411357,
+          44.095738
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Bédoin (SDIS 84 - Vaucluse)",
-        "description": "1 VSAV\n1 CCR-SR\n1 CCF\n1 VTU\n1 VLHR"
+        "name": "CIS Sault (SDIS 84 - Vaucluse)",
+        "description": "26 SPV\n\n1 VSAV\n1 CCR\n1 CCF\n1 CCGC\n1 VTU\n1 VLHR"
       },
-      "id": "CrMKO"
+      "id": "1Wq3z"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.144064,
+          44.179176
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Malaucène (SDIS 84 - Vauccluse)",
+        "description": "530 interventions en 2025\n\n2 VSAV\n1 CCRSR\n3 CCF\n1 VTU\n1 VLHR"
+      },
+      "id": "NipEt"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.183932,
+          44.063872
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mormoiron (SDIS 84 - Vaucluse)",
+        "description": "1 VSAV\n1 CCRL\n1 CCF\n1 VTU\n1 VLHR"
+      },
+      "id": "yzbZX"
     },
     {
       "type": "Feature",
