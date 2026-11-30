@@ -768,25 +768,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.047537,
-          49.405961
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS Attichy (SDIS 60 - Oise)",
-        "description": "6 SPP\n56 SPV\n\n1 250 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 BEA\n1 CCF\n1 DAP\n1 VTU\n2 VL\n1 VLTT\n1 BRS\n1 MPR"
-      },
-      "id": "AyNDU"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.576267,
           49.471373
         ]
@@ -1395,25 +1376,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.106234,
-          49.450876
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS Beauvais - Nord (SDIS 60 - Oise)",
-        "description": "2 000 interventions annuelles\n\n1 VSAV\n1 VSRM\n1 FPT\n1 VTU\n1 VL\n1 VLC"
-      },
-      "id": "QwNTE"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.107041,
           45.264282
         ]
@@ -1579,25 +1541,6 @@
         "description": "32 SPV\n\n615 interventions en 2022\n\n2 VSAV\n1 VSR\n1 FPT\n1 CCF\n1 VTU\n1 VIDL\n1 VLHR"
       },
       "id": "EzMTk"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.799717,
-          49.298137
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS Béthisy St Pierre (SDIS 60 - Oise)",
-        "description": "31 SPV\n\n600 interventions annuelles\n\n1 VSAV\n1 VSRL\n1 CCR\n1 VTU\n2 VL"
-      },
-      "id": "cwNjU"
     },
     {
       "type": "Feature",
@@ -2225,25 +2168,6 @@
         "description": "42 SPV\n\n900 interventions annuelles\n\n2 VSAV\n1 FPT\n1 EPS\n1 CCF\n1 VL\n1 VTP\n1 VLTT\n1 BRS"
       },
       "id": "Q4MzE"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.303545,
-          49.62956
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS Breteuil (SDIS 60 - Oise)",
-        "description": "6 SPP\n68 SPV\n\n1 161 interventions en 2022\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS18\n1 CCF2\n1 VTU\n3 VL\n1 VLC"
-      },
-      "id": "M3OTE"
     },
     {
       "type": "Feature",
@@ -7892,25 +7816,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.747692,
-          43.956093
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS Les Angles (SDIS 30 - Gard)",
-        "description": "13 SPP\n80 SPV\n\n2 136 interventions en 2022\n\n2 VSAV\n1 FSR\n1 FPT\n1 EPS\n2 CCF"
-      },
-      "id": "I4Mzk"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.485903,
           43.462837
         ]
@@ -10073,25 +9978,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.498354,
-          47.56026
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS Muzillac (SDIS 56 - Morbihan)",
-        "description": "52 SPV\n\n1 340 interventions en 2023\n\n2 VSAV\n1 FPT\n1 VTUS\n1 VLHR\n1 VLHRSC\n1 CCF\n1 VTP\n1 VL\n1 CSL\n1 Moto marine"
-      },
-      "id": "gxNDY"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.009616,
           48.560694
         ]
@@ -11017,25 +10903,6 @@
         "description": "27 SPV\n\n159 interventions en 2018\n\n1 VSAV – 1 FPT – 1 VTU – 1 VLF"
       },
       "id": "ExNjY"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.424465,
-          48.492688
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS Plabennec (SDIS 29 - Finistère)",
-        "description": "35 SPV\n\n487 interventions en 2020\n\n1 VSAV\n1 FPT\n1 VTU\n1 VL\n1 VLHR\n1 RPMA"
-      },
-      "id": "U0MzA"
     },
     {
       "type": "Feature",
@@ -14735,25 +14602,6 @@
         "description": "21 SPV\n\n193 interventions\n\n1 VSAV\n1 CCR\n1 VTULHR\n1 VLHR\n1 GER\n1 MPR"
       },
       "id": "k5NjY"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.043838,
-          47.514299
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS St Gildas des Bois (SDIS 44 - Loire Atlantique)",
-        "description": "44 SPV\n\n320 interventions annuelles\n\n1 VL ; 1 VSAV ; 1 VTU ; 1 VSRM ; 1 FPT ; 1 CCFM"
-      },
-      "id": "EwMzE"
     },
     {
       "type": "Feature",
@@ -23022,25 +22870,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.232842,
-          49.170671
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Chambly (SDIS 60 - Oise)",
-        "description": "6 SPP\n80 SPV\n\n2 200 interventions annuelles\n\n2 VSAV\n1 VSRM\n1 VPS\n1 FPT\n1 CCF\n1 DAL\n1 VTU\n2 VL"
-      },
-      "id": "M1NDI"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.219976,
           45.883235
         ]
@@ -23073,44 +22902,6 @@
         "description": "34 SPV\n\n334 interventions en 2019\n\n1 VSAV\n1 FPT\n1 VTU\n1 VLHR\n1 VLCG\n1 MPR"
       },
       "id": "AzOTM"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.876876,
-          49.272351
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Chaumont en Vexin (SDIS 60 - Oise)",
-        "description": "9 SPP\n65 SPV\n\n1 700 interventions annuelles\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS24\n1 CCF\n1 DAL\n1 VTP\n2 VTU\n2 VL\n1 VLPAM"
-      },
-      "id": "Q0NTg"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.397348,
-          49.388023
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Clermont (SDIS 60 - Oise)",
-        "description": "22 SPP\n80 SPV\n\n2 794 interventions en 2022\n\n2 VSAV\n1 VSRM\n1 FPT\n1 CCF4\n1 BEAC\n1 FDGP\n1 CMM\n2 VTU\n2 VL\n1 VLC\n1 VLTT\n1 BRS\n1 MPR"
-      },
-      "id": "k4NjI"
     },
     {
       "type": "Feature",
@@ -23667,44 +23458,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.902051,
-          49.443045
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS La Chapelle aux Pots (SDIS 60 - Oise)",
-        "description": "5 SPP\n59 SPV\n\n1 144 interventions en 2022\n\n2 VSAV\n1 FPTSR\n1 EPS32\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 VLC"
-      },
-      "id": "gyMzY"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.537541,
-          49.130257
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS La Chapelle en Serval (SDIS 60 - Oise)",
-        "description": "1 SPP\n35 SPV\n\n811 interventions en 2022\n\n1 VSAV\n1 VSRL\n1 FPT\n1 VTU\n1 VL"
-      },
-      "id": "A5MDA"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.520456,
           48.835296
         ]
@@ -23813,25 +23566,6 @@
         "description": "10 SPP\n90 SPV\n\n2 946 interventions en 2019\n\n2 VSAV\n1 FPT\n1 EPS 18\n1 VLM\n1 VLI\n2 VTU\n1 VSR\n1 VCYNO\n1 VLCG\n1 VTUL\n1 VLTT\n1 VL\n1 VFF \n1 VTP\n1 CCGC 13 000\n3 CCF (2-3500L 1-4000L)\n1 CCFS 6000L\n1 MPR\n1 PCC"
       },
       "id": "cyOTM"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.449656,
-          49.159695
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Lamorlaye (SDIS 60 - Oise)",
-        "description": "21 SPP\n47 SPV\n\n2 800 interventions annuelles\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS\n1 CCF\n1 FDGP\n2 VTU\n1 VLTT\n3 VL\n1 BLS\n1 MPR"
-      },
-      "id": "2V7w0"
     },
     {
       "type": "Feature",
@@ -23965,25 +23699,6 @@
         "description": "27 SPV\n\n556 interventions en 2025\n\n1 VSAV\n1 FPTSR\n1 EPS30\n1 CCF\n1 CID\n1 VLHR\n1 VL\n1 RMP90\n1 MPR\n1 BRS"
       },
       "id": "c5MTc"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.463427,
-          49.323975
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Liancourt (SDIS 60 - Oise)",
-        "description": "13 SPP\n66 SPV\n\n2 000 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 VPS\n1 CCFS\n1 FDGP\n1 VTU\n1 VLC\n2 VL"
-      },
-      "id": "AzNzg"
     },
     {
       "type": "Feature",
@@ -24155,25 +23870,6 @@
         "description": "68 SPV\n\n1 500 sorties d'engin\n\n2 VL\n2 VSAV\n1 FPT\n1 VTUTP\n1 CCGC\n1 RELEC\n1 RGAZ"
       },
       "id": "AxMDQ"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.436894,
-          49.261748
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Montataire (SDIS 60 - Oise)",
-        "description": "4 SPP\n30 SPV\n\n1 600 interventions annuelles\n\n1 VSAV\n1 FPT\n1 VTU\n1 VL"
-      },
-      "id": "NGV40"
     },
     {
       "type": "Feature",
@@ -24389,63 +24085,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.795913,
-          49.138582
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Nanteuil le Haudouin (SDIS 60 - Oise)",
-        "description": "6 SPP\n66 SPV\n\n1 423 interventions en 2022\n\n2 VSAV\n1 FPTSR\n1 VPS\n1 EPS24\n1 CCF\n1 CD600\n1 VTU\n1 VTP\n2 VTUL\n1 VL\n1 MPR"
-      },
-      "id": "EyMDg"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.21301,
-          49.329772
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Noailles (SDIS 60 - Oise)",
-        "description": "6 SPP\n98 SPV\n\n1 900 interventions annuelles\n\n2 VSAV\n1 VSRM\n1 FPT\n1 CCFS\n2 VTU\n2 VL\n1 VLC\n1 DAL\n1 VSSO\n1 VLPAM\n1 MPR"
-      },
-      "id": "UyNDg"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.472031,
-          49.279705
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Nogent sur Oise (SDIS 60 - Oise)",
-        "description": "2 200 interventions annuelles\n\n1 VSAV\n1 VTUPA\n1 FPT\n1 VL"
-      },
-      "id": "U1MDc"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -2.255974,
           47.004095
         ]
@@ -24459,25 +24098,6 @@
         "description": "900 interventions annuelles\n\n3 VSAV\n1 FSR\n1 FPT\n1 CCF\n1 VTU\n1 VLTT\n1 VLOD\n1 CSL"
       },
       "id": "U3OTI"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.256355,
-          49.557324
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Noyers Saint-Martin (SDIS 60 - Oise)",
-        "description": "Environ 500 interventions annuelles\n\n1 VSAV\n1 VSRL\n1 CCR\n1 VTU\n1 VL"
-      },
-      "id": "k3MzE"
     },
     {
       "type": "Feature",
@@ -24649,25 +24269,6 @@
         "description": "23 SPV\n\n315 interventions en 2019\n\n1 FPT – 1 VLD – 1 VSAV - 1 BRS"
       },
       "id": "EwOTA"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.751946,
-          49.538104
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Ressons sur Matz (SDIS 60 - Oise)",
-        "description": "8 SPP\n66 SPV\n\n1 100 interventions annuelles\n\n2 VSAV\n1 VSRM\n1 VPS\n1 FPT\n1 FDGP\n1 CCF\n1 VTU\n2 VL\n1 VLC"
-      },
-      "id": "A4OTE"
     },
     {
       "type": "Feature",
@@ -24879,25 +24480,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.427539,
-          49.514684
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Saint-Just en Chaussée (SDIS 60 - Oise)",
-        "description": "6 SPP\n50 SPV\n\n1 250 interventions annuelles\n\n2 VSAV\n1 VSRM\n1 CCR\n1 EPS18\n1 VTU\n2 VL"
-      },
-      "id": "ZxZI8"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           1.492311,
           45.843319
         ]
@@ -25025,25 +24607,6 @@
         "description": "1 VSAV\n1 CCFMA\n1 VTU\n1 VLHR\n1 BRS"
       },
       "id": "k2ODY"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.591996,
-          49.203804
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Senlis (SDIS 60 - Oise)",
-        "description": "16 SPP\n55 SPV\n\n2 400 interventions annuelles\n\n2 VSAV\n1 VSRM\n1 VPS\n1 FPT\n1 BEA18\n1 CCF4\n1 DA\n1 VTP\n2 VTU\n3 VL"
-      },
-      "id": "iQj9U"
     },
     {
       "type": "Feature",
@@ -25823,25 +25386,6 @@
         "description": "38 SPP\n120 SPV\n\n3 857 interventions en 2022\n\n4 VSAV\n1 VSRM\n1 VPI\n2 FPT\n1 BEA\n4 CCF\n1 CCFS\n2 VTU\n1 VPL\n1 VTP\n1 VPCS\n1 VGRIMP\n1 CEPOL\n1 VLI\n1 VIRT\n1 VRAD\nPlusieurs VL et VLHR\n2 CSL"
       },
       "id": "E5NTg"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.088947,
-          49.420214
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CSP Beauvais (SDIS 60 - Oise)",
-        "description": "57 SPP\n90 SPV\n\n6 062 interventions en 2022\n\n3 VSAV\n1 VPS (Balisage)\n1 FSR\n2 FPT\n1 CCF4\n1 BEA\n1 EPS18\n1 VLTT\n1 DAP\n2 VTU\n2 VL\n1 VGD\n1 VGRIMP\n1 VIRT\n1 VCYNO\n1 VPL\n1 PCC\n1 PMA\n1 CSL\n1 BRL\n1 LCM"
-      },
-      "id": "M4MjU"
     },
     {
       "type": "Feature",
@@ -27491,25 +27035,6 @@
         "description": "7 SPP\n65 SPV\n\n1 500 interventions par an\n\n2 VSAV / 1 VSM / 1 VTU / 1 VSRM / 1 FPT / 1 VLHR / 1 CCFL / 1 CCFM / 1 CCFS / 1 VPCE / 1 CeEM / 1 CeCGC / 1 VIRT / 1 VTP / 1 VLU / 1 VLR / 1 MPR / 1 BLS"
       },
       "id": "cyODc"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.881363,
-          43.999483
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CSR Sorgues (SDIS 84 - Vaucluse)",
-        "description": "27 SPP\n65 SPV\n\nEnviron 3 500 interventions par an\n\n3 VSAV\n1 FPT\n1 FPTLSR\n1 CCFM 4000\n1 CCFM 2500 (+1 en saison)\n1 VARBC\n1 CCGC 22000\n1 VSEC\n1 BLS\n1 BRS\n1 VAQUA\n1 CTU\n1 VTU\n1 VLU\n2 VLHR\n2 VLC (CDC et Adj)\n1 VLCG\n1 VTP\n1 Moto\n1 MPR\n"
-      },
-      "id": "A4ODA"
     },
     {
       "type": "Feature",
@@ -29610,6 +29135,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          3.509059,
+          49.201406
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Fère en Tardenois (SDIS 02 - Aisne)",
+        "description": "27 SPV dont 2 ISP\n\n1 VSAV\n1 VBRID\n1 FPT\n1 CCF\n1 VLHR\n1 MPR"
+      },
+      "id": "gCseI"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           3.412929,
           49.94694
         ],
@@ -29827,6 +29367,21 @@
         "description": "32 SPV\n\n623 interventions en 2025\n\n1 VSAV\n1 VSRL\n1 CCR\n1 PMA\n1 VTU\n1 VLHR\n1 BRS\n1 MPR"
       },
       "id": "Q1OTk"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.382244,
+          48.898727
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Viels-Maisons (SDIS 02 - Aisne)",
+        "description": "234 interventions en 2024\n\n1 VSAV\n1 FPT\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "PYl9A"
     },
     {
       "type": "Feature",
@@ -30065,6 +29620,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          3.415782,
+          49.053677
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CSP Château-Thierry (SDIS 02 - Aisne)",
+        "description": "30 SPP\n70 SPV\n\n3 500 interventions annuelles\n\n3 VSAV\n1 VSRM\n1 FPT\n1 EPC\n1 CCF\n1 FDGP\n1 VSD\n1 VTP\n1 CCEM\n1 VPI\n2 VTU\n3 VL\n1 BRS\n1 RGE\n1 MPR"
+      },
+      "id": "WUCkw"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           3.221633,
           49.626971
         ],
@@ -30110,46 +29680,16 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          3.382244,
-          48.898727
+          3.307775,
+          49.85063
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Viels-Maisons (SDIS 02 - Aisne)",
-        "description": "234 interventions en 2024\n\n1 VSAV\n1 FPT\n1 VTU\n1 VL\n1 MPR"
+        "name": "CSP Saint Quentin (SDIS 02 - Aisne)",
+        "description": "78 SPP\n64 SPV\n\n8 000 interventions annuelles\n\n4 VSAV\n1 VSRM\n3 FPT\n1 EPS\n1 BEA\n1 CCF\n1 CDHR\n2 VTU\n1 VPL\n1 VIMP\n1 VPCE\n1 CEPMA\n1 CERT\n2 VLCG\n1 VLCC\n1 VLCS\n2 VL\n1 MPR\n1 CSL\n1 BRS"
       },
-      "id": "PYl9A"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          3.509059,
-          49.201406
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Fère en Tardenois (SDIS 02 - Aisne)",
-        "description": "27 SPV dont 2 ISP\n\n1 VSAV\n1 VBRID\n1 FPT\n1 CCF\n1 VLHR\n1 MPR"
-      },
-      "id": "gCseI"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          3.415782,
-          49.053677
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CSP Château-Thierry (SDIS 02 - Aisne)",
-        "description": "30 SPP\n70 SPV\n\n3 500 interventions annuelles\n\n3 VSAV\n1 VSRM\n1 FPT\n1 EPC\n1 CCF\n1 FDGP\n1 VSD\n1 VTP\n1 CCEM\n1 VPI\n2 VTU\n3 VL\n1 BRS\n1 RGE\n1 MPR"
-      },
-      "id": "WUCkw"
+      "id": "VrbHw"
     },
     {
       "type": "Feature",
@@ -33312,7 +32852,7 @@
           "labelInteractive": true
         },
         "name": "CIS Falaise (SDIS 14 - Calvados)",
-        "description": "14 SPP\n49 SPV\n\n1 007 interventions en 2024\n\n2 VSAV\n1 VSRM\n1 FPT\n1 BEA\n1 CCF\n1 CCGC-LC\n1 VTU\n2 VL\n1 VLHR\n1 VTP\n1 VLCG"
+        "description": "14 SPP\n52 SPV\n\n1 137 interventions en 2026\n\n2 VSAV\n1 VSRM\n1 FPT\n1 BEA\n1 CCF\n1 CCGC-LC\n1 VTU\n2 VL\n1 VLHR\n1 VTP\n1 VLCG"
       },
       "id": "Y4ODU"
     },
@@ -33369,7 +32909,7 @@
           "labelInteractive": true
         },
         "name": "CIS Houlgate (SDIS 14 - Calvados)",
-        "description": "19 SPV\n\n420 interventions en 2025\n\n1 VSAV (+1 en été)\n1 FPT\n1 CCGC\n1 VTU\n1 VL\n1 REP\n1 MPR"
+        "description": "20 SPV\n\n569 interventions en 2026\n\n1 VSAV (+1 en été)\n1 FPT\n1 CCGC\n1 VTU\n1 VL\n1 REP\n1 MPR"
       },
       "id": "c0Njk"
     },
@@ -33863,7 +33403,7 @@
           "labelInteractive": true
         },
         "name": "CS Pont d'Ouilly (SDIS 14 - Calvados)",
-        "description": "24 SPV\n\n225 interventions en 2025\n\n1 VSAV\n1 CCR\n1 VAR\n1 VTU\n1 VLU\n1 BRS"
+        "description": "24 SPV\n\n323 interventions en 2026\n\n1 VSAV\n1 CCR\n1 VAR\n1 VTU\n1 VLU\n1 BRS"
       },
       "id": "I4MDU"
     },
@@ -34110,7 +33650,7 @@
           "labelInteractive": true
         },
         "name": "CSP Lisieux (SDIS 14 - Calvados)",
-        "description": "36 SPP\n67 SPV\n\n2 784 interventions en 2025\n\n3 VSAV\n1 VSRS\n2 FPT\n1 EPC33\n1 CCF4\n1 CCFS\n2 VTU\n1 VTP\n1 CCGC\n1 VLHR\n2 VLCG\n3 VL\n1 VLC\n2 VPCE\n1 CEPOL\n1 CEPMA\n1 CEDA\n1 BRS\n"
+        "description": "38 SPP\n66 SPV\n\n3 225 interventions en 2026\n\n3 VSAV\n1 VSRS\n2 FPT\n1 EPC33\n1 CCF4\n1 CCFS\n1 CCGC\n2 VTU\n1 VTP\n1 VLHR\n2 VLCG\n3 VL\n1 VLC\n2 VPCE\n1 CEPOL\n1 CEPMA\n1 CEDA\n1 BRS\n"
       },
       "id": "k2Mjc"
     },
@@ -40857,6 +40397,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.424465,
+          48.492688
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS Plabennec (SDIS 29 - Finistère)",
+        "description": "38 SPV\n\n592 interventions en 2026\n\n1 VSAV\n1 FPT\n1 VTU\n1 VL\n1 VLHR\n1 RPMA"
+      },
+      "id": "U0MzA"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.609612,
           43.821578
         ]
@@ -40976,6 +40535,21 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
+          3.873174,
+          43.949296
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint Hippolyte du Fort (SDIS 30 - Gard)",
+        "description": "9 SPP\n73 SPV\n\n1 200 interventions annuelles\n\n2 VSAV\n1 VSRL\n1 FPT\n1 EPS\n3 CCF\n1 CCGC\n1 VTU\n1 VLHR\n2 VL\n1 MPR"
+      },
+      "id": "0IKuL"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
           3.895506,
           44.100981
         ],
@@ -40986,21 +40560,6 @@
         "description": "5 SPP\n63 SPV\n\n900 interventions annuelles\n\n2 VSAV\n1 FPTSR\n2 CCF\n1 VTUBS\n1 VLHR\n2 VL"
       },
       "id": "NAOxS"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          4.150965,
-          43.525798
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Terre de Camargue (SDIS 30 - Gard)",
-        "description": "15 SPP\n83 SPV\n\n2 800 interventions annuelles\n\n3 VSAV\n1 VSRL\n1 FPT\n1 EPS32\n3 CCF\n1 VPL\n1 VTU\n2 VLHR\n1 CSL\n1 BRS\n3 VL\n1 VLC"
-      },
-      "id": "6Ad0s"
     },
     {
       "type": "Feature",
@@ -41021,16 +40580,35 @@
       "type": "Feature",
       "geometry": {
         "coordinates": [
-          3.873174,
-          43.949296
+          4.150965,
+          43.525798
         ],
         "type": "Point"
       },
       "properties": {
-        "name": "CIS Saint Hippolyte du Fort (SDIS 30 - Gard)",
-        "description": "9 SPP\n73 SPV\n\n1 200 interventions annuelles\n\n2 VSAV\n1 VSRL\n1 FPT\n1 EPS\n3 CCF\n1 CCGC\n1 VTU\n1 VLHR\n2 VL\n1 MPR"
+        "name": "CIS Terre de Camargue (SDIS 30 - Gard)",
+        "description": "15 SPP\n83 SPV\n\n2 800 interventions annuelles\n\n3 VSAV\n1 VSRL\n1 FPT\n1 EPS32\n3 CCF\n1 VPL\n1 VTU\n2 VLHR\n1 CSL\n1 BRS\n3 VL\n1 VLC"
       },
-      "id": "0IKuL"
+      "id": "6Ad0s"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.747692,
+          43.956093
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS Les Angles (SDIS 30 - Gard)",
+        "description": "17 SPP\n87 SPV\n\n2 100 interventions annuelles\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS\n2 CCF\n1 VTU\n1 VLHR\n2 VL\n1 VLC\n1 MPR"
+      },
+      "id": "I4Mzk"
     },
     {
       "type": "Feature",
@@ -49615,7 +49193,7 @@
           "labelInteractive": true
         },
         "name": "CIS Paimboeuf (SDIS 44 - Loire Atlantique)",
-        "description": "34 SPV\n\n400 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
+        "description": "35 SPV\n\n420 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
       },
       "id": "QxOTk"
     },
@@ -50051,6 +49629,25 @@
         "description": "40 SPV\n\n400 interventions par an\n\n1 VSAV\n1 FPTSR\n1 CCF\n1 VPR\n1 VL\n1 VPCE\n1 CEDA\n1 CEACC\n1 CSL\n1 MPR"
       },
       "id": "IHJK2"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.043838,
+          47.514299
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS St Gildas des Bois (SDIS 44 - Loire Atlantique)",
+        "description": "45 SPV\n\n406 interventions en 2026\n\n1 VSAV\n1 VSRM\n1 FPT\n1 CCF\n1 VTU\n1 VL"
+      },
+      "id": "EwMzE"
     },
     {
       "type": "Feature",
@@ -52091,7 +51688,7 @@
       },
       "properties": {
         "name": "CIS Longué-Jumelles (SDIS 49 - Maine et Loire)",
-        "description": "38 SPV\n\n359 interventions en 2024\n\n1 VSAV\n1 FPTSR\n1 VTUBS\n1 VLHR\n1 VL\n1 MPR"
+        "description": "40 SPV\n\n400 interventions en 2026\n\n1 VSAV\n1 FPTSR\n1 VTUBS\n1 VLHR\n1 VL\n1 MPR"
       },
       "id": "3lO0S"
     },
@@ -52498,7 +52095,7 @@
           "labelInteractive": true
         },
         "name": "CIS Avranches (SDIS 50 - Manche)",
-        "description": "22 SPP\n78 SPV\n\n2 400 interventions en 2025\n\n3 VSAV\n1 VSRM\n1 FPTL\n1 FPT\n1 EPS\n1 CCF\n1 VTU\n1 VASIRT\n1 PMA\n1 PCC\n1 VTP\n4 VL\n1 VLTT\n1 CSL\n1 MPR"
+        "description": "22 SPP\n78 SPV\n\n2 700 interventions en 2026\n\n3 VSAV\n1 VSRM\n1 FPTL\n1 FPT\n1 EPS\n1 CCF\n1 VTU\n1 VASIRT\n1 PMA\n1 PCC\n1 VTP\n4 VL\n1 VLTT\n1 CSL\n1 MPR"
       },
       "id": "U0NTQ"
     },
@@ -53056,7 +52653,7 @@
           "labelInteractive": true
         },
         "name": "CIS Picauville (SDIS 50 - Manche)",
-        "description": "30 SPV\n\n314 interventions en 2025\n\n1 VSAV\n1 FPT\n1 VID\n1 VL\n1 BLS"
+        "description": "28 SPV\n\n415 interventions en 2026\n\n1 VSAV\n1 FPT\n1 VID\n1 VL\n1 BLS"
       },
       "id": "A2NTE"
     },
@@ -53185,7 +52782,7 @@
       },
       "properties": {
         "name": "CIS Saint-James (SDIS 50 - Manche)",
-        "description": "31 SPV\n\n611 interventions en 2023\n\n1 VSAV\n1 FPT\n1 CCF\n1 VBS\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
+        "description": "26 SPV\n\n576 interventions en 2026\n\n1 VSAV\n1 FPT\n1 CCF\n1 VBS\n1 VTU\n1 VLHR\n1 VL\n1 MPR"
       },
       "id": "w8TgY"
     },
@@ -53280,7 +52877,7 @@
           "labelInteractive": true
         },
         "name": "CIS Sartilly-Baie-Bocage (SDIS 50 - Manche)",
-        "description": "34 SPV\n\n510 interventions en 2025\n\n1 VSAV\n1 FPT\n1 CCGC\n1 VID\n1 VL\n1 MPR"
+        "description": "37 SPV\n\n728 interventions en 2026\n\n1 VSAV\n1 FPT\n1 CCGC\n1 VID\n1 VL\n1 MPR"
       },
       "id": "c2MzM"
     },
@@ -53318,7 +52915,7 @@
           "labelInteractive": true
         },
         "name": "CIS St Hilaire du Harcoüet (SDIS 50 - Manche)",
-        "description": "3 SPP\n42 SPV dont deux SSSM\n\n1 051 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS\n1 CCF\n1 VTU\n1 VL\n1 VLC\n1 MPR\n1 BRL"
+        "description": "3 SPP\n42 SPV dont deux SSSM\n\n1 150 interventions en 2026\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS\n1 CCF\n1 VTU\n1 VL\n1 VLC\n1 MPR\n1 BRL"
       },
       "id": "c1NzA"
     },
@@ -54053,7 +53650,7 @@
       },
       "properties": {
         "name": "CIS Changé (SDIS 53 - Mayenne)",
-        "description": "6 SPP\n30 SPV\n\n2 VSAV\n1 FPTSR\n1 CCF\n1 CCGC-LC\n1 VTU\n2 VL"
+        "description": "11 SPP\n44 SPV\n\n1 400 interventions en 2026\n\n2 VSAV\n1 FPTSR\n1 CCF\n1 CCGC-LC\n1 VTU\n2 VL"
       },
       "id": "Y2NTY"
     },
@@ -54237,7 +53834,7 @@
       },
       "properties": {
         "name": "CIS Quelaines sur Gault (SDIS 53 - Mayenne)",
-        "description": "31 SPV\n\n300 interventions annuelles\n\n1 VSAV\n1 CCR\n1 CCGC\n1 VTU\n1 VL"
+        "description": "30 SPV\n\n250 interventions annuelles\n\n1 VSAV\n1 CCR\n1 CCGC\n1 VTU\n1 VL"
       },
       "id": "lm4H9"
     },
@@ -54312,7 +53909,7 @@
       },
       "properties": {
         "name": "CIS Sainte Suzanne (SDIS 53 - Mayenne)",
-        "description": "25 SPV\n\n420 interventions en 2025\n\n1 VSAV\n1 CCR\n1 DATT\n1 VTUB\n1 VL"
+        "description": "25 SPV\n\n404 interventions en 2026\n\n1 VSAV\n1 CCR\n1 DATT\n1 VTUB\n1 VL"
       },
       "id": "W6gll"
     },
@@ -54432,6 +54029,21 @@
         "description": "13 SPP\n82 SPV dont 12 ISP\n\n1 750 interventions annuelles\n\n3 VSAV\n1 VSRM\n1 VLI\n1 FPTL\n1 FPT\n1 EPS\n1 CCF4\n1 CCR\n1 VTP\n1 VTU\n1 VLCG\n3 VL\n2 BRS\n1 RGE\n1 RBAR\n1 MPR"
       },
       "id": "ys4DJ"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.858135,
+          48.338209
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Saint-Denis-de-Gastines (SDIS 53 - Mayenne)",
+        "description": "306 interventions en 2026\n\n1 VSAV\n1 CCGC\n1 VTU\n1 VL\n1 MPR"
+      },
+      "id": "zrFlW"
     },
     {
       "type": "Feature",
@@ -54744,7 +54356,7 @@
           "labelInteractive": true
         },
         "name": "CIS Carnac (SDIS 56 - Morbihan)",
-        "description": "7 SPP\n57 SPV\n\n1 460 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 VTUS\n1 VSC\n1 VLHR\n1 VL\n1 VLTU\n2 CSL\n1 MPR"
+        "description": "7 SPP\n57 SPV\n\n1 582 interventions en 2026\n\n2 VSAV\n1 FPTSR\n1 EPS\n1 CCF\n1 VTUS\n1 VSC\n1 VLHR\n1 VL\n1 VLTU\n2 CSL\n1 MPR"
       },
       "id": "g2ODA"
     },
@@ -55519,6 +55131,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.498354,
+          47.56026
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS Muzillac (SDIS 56 - Morbihan)",
+        "description": "52 SPV\n\n1 704 interventions en 2026\n\n2 VSAV\n1 FPT\n1 VTUS\n1 VLHR\n1 VLHRSC\n1 CCF\n1 VTP\n1 VL\n1 CSL\n1 Moto marine"
+      },
+      "id": "gxNDY"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.094711,
           48.636567
         ]
@@ -55871,7 +55502,7 @@
           "labelInteractive": true
         },
         "name": "UO Forbach (SDIS 57 - Moselle)",
-        "description": "31 SPP\n50 SPV\n\n3 100 interventions en 2023\n\n3 VSAV\n1 FPTSR\n1 FPTL\n1 EPA\n1 FDGP\n1 CCF\n1 VLCG\n1 VL\n2 VPR\n1 VID\n1 VTU\n1 VB\n1 VRM\n1 VTP\n1 VLTT\n1 VPCE\n1 CEPMA\n1 BRS\n1 RGRIMP"
+        "description": "31 SPP\n50 SPV\n\n3 500 interventions en 2026\n\n3 VSAV\n1 FPTSR\n1 FPTL\n1 EPA\n1 FDGP\n1 CCF\n1 VLCG\n1 VL\n2 VPR\n1 VID\n1 VTU\n1 VB\n1 VRM\n1 VTP\n1 VLTT\n1 VPCE\n1 CEPMA\n1 BRS\n1 RGRIMP"
       },
       "id": "kyMTQ"
     },
@@ -57341,9 +56972,28 @@
       },
       "properties": {
         "name": "CIS Auneuil (SDIS 60 - Oise)",
-        "description": "713 interventions en 2022\n\n2 VSAV\n1 VTUPA\n1 CCR\n1 VTU\n1 VLC\n1 MPR"
+        "description": "822 interventions en 2025\n\n2 VSAV\n1 VTUPA\n1 CCR\n1 VTU\n1 VLC\n1 MPR"
       },
       "id": "gwODQ"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.106234,
+          49.450876
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS Beauvais - Nord (SDIS 60 - Oise)",
+        "description": "2 275 interventions en 2025\n\n1 VSAV\n1 VSRM\n1 FPT\n1 VTU\n1 VL\n1 VLC"
+      },
+      "id": "QwNTE"
     },
     {
       "type": "Feature",
@@ -57356,9 +57006,28 @@
       },
       "properties": {
         "name": "CIS Bresles (SDIS 60 - Oise)",
-        "description": "5 SPP\n47 SPV\n\n900 interventions annuelles\n\n2 VSAV\n1 VTUPA\n1 FPT\n1 VL\n1 VPCE\n1 CECGC\n1 CEUPS"
+        "description": "5 SPP\n47 SPV\n\n1 014 interventions en 2025\n\n2 VSAV\n1 VTUPA\n1 FPT\n1 VL\n1 VPCE\n1 CECGC\n1 CEUPS"
       },
       "id": "UwMDU"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.303545,
+          49.62956
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS Breteuil (SDIS 60 - Oise)",
+        "description": "6 SPP\n68 SPV\n\n1 348 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS18\n1 CCF2\n1 VTU\n3 VL\n1 VLC"
+      },
+      "id": "M3OTE"
     },
     {
       "type": "Feature",
@@ -57371,7 +57040,7 @@
       },
       "properties": {
         "name": "CIS Crevecoeur le Grand (SDIS 60 - Oise)",
-        "description": "1 590 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 BEA18\n1 CCF4\n2 VTU\n1 VLSM\n1 VL\n1 VLTT\n1 VLC\n1 RPO\n1 RTURBEX"
+        "description": "1 554 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 BEA18\n1 CCF4\n2 VTU\n1 VLSM\n1 VL\n1 VLTT\n1 VLC\n1 RPO\n1 RTURBEX"
       },
       "id": "UxMDM"
     },
@@ -57386,7 +57055,7 @@
       },
       "properties": {
         "name": "CIS Estrées Saint Denis (SDIS 60 - Oise)",
-        "description": "1 046 interventions en 2022\n\n2 VSAV\n1 FPTSR\n1 CCI4\n1 VTU\n1 VL\n1 VLC"
+        "description": "1 078 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 CCI4\n1 VTU\n1 VL\n1 VLC"
       },
       "id": "g3MDk"
     },
@@ -57401,7 +57070,7 @@
       },
       "properties": {
         "name": "CIS Formerie (SDIS 60 - Oise)",
-        "description": "867 interventions en 2022\n\n2 VSAV\n1 VSRM\n1 CCR\n1 DAL\n1 VTU\n2 VL\n1 MPR"
+        "description": "816 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 CCR\n1 DAL\n1 VTU\n2 VL\n1 MPR"
       },
       "id": "AwNjU"
     },
@@ -57416,7 +57085,7 @@
       },
       "properties": {
         "name": "CIS Grandvilliers (SDIS 60 - Oise)",
-        "description": "1 093 interventions en 2022\n\n2 VSAV\n1 VTUPA\n1 FPT\n1 CCF4\n2 VL\n1 VLC"
+        "description": "1 079 interventions en 2025\n\n2 VSAV\n1 VTUPA\n1 FPT\n1 CCF4\n2 VL\n1 VLC"
       },
       "id": "gyOTU"
     },
@@ -57431,7 +57100,7 @@
       },
       "properties": {
         "name": "CIS Guiscard (SDIS 60 - Oise)",
-        "description": "502 interventions en 2022\n\n1 VSAV\n1 VSRM\n1 CCR\n1 VTU\n1 VL\n1 BLS\n1 MPR"
+        "description": "339 interventions en 2025\n\n1 VSAV\n1 VSRM\n1 CCR\n1 VTU\n1 VL\n1 BLS\n1 MPR"
       },
       "id": "cyMDE"
     },
@@ -57461,9 +57130,24 @@
       },
       "properties": {
         "name": "CIS Maignelay Montigny (SDIS 60 - Oise)",
-        "description": "858 interventions en 2022\n\n2 VSAV\n1 FPTSR\n1 CCF2\n2 VTU\n1 VL\n1 VLC"
+        "description": "920 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 CCF2\n2 VTU\n1 VL\n1 VLC"
       },
       "id": "A4ODM"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.075871,
+          49.13489
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mareuil sur Ourcq (SDIS 60 - Oise)",
+        "description": "300 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VTU-PA\n1 VL"
+      },
+      "id": "B8Mjo"
     },
     {
       "type": "Feature",
@@ -57476,7 +57160,7 @@
       },
       "properties": {
         "name": "CIS Marseille en Beauvaisis (SDIS 60 - Oise)",
-        "description": "44 SPV\n\n550 interventions annuelles\n\n1 VSAV\n1 VSRL\n1 CCR\n1 VTU\n1 VL"
+        "description": "44 SPV\n\n436 interventions en 2025\n\n1 VSAV\n1 VSRL\n1 CCR\n1 VTU\n1 VL"
       },
       "id": "QwNDk"
     },
@@ -57491,7 +57175,7 @@
       },
       "properties": {
         "name": "CIS Méru (SDIS 60 - Oise)",
-        "description": "2 625 interventions en 2022\n\n2 VSAV\n1 VSRM\n1 VBS\n1 FPT\n1 EPC32\n1 CCF2\n2 VTU\n1 VLTT\n1 VPCE\n1 CEAR\n1 RPO\n2 VL\n1 VLC"
+        "description": "2 834 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 VBS\n1 FPT\n1 EPC32\n1 CCF2\n2 VTU\n1 VLTT\n1 VPCE\n1 CEAR\n1 RPO\n2 VL\n1 VLC"
       },
       "id": "g2NjU"
     },
@@ -57506,7 +57190,7 @@
       },
       "properties": {
         "name": "CIS Noyon (SDIS 60 - Oise)",
-        "description": "2 701 interventions en 2022\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS30\n1 CCF4\n1 FDGP\n1 VPCE\n1 CECGC\n1 VLTT\n2 VTU\n2 VL\n1 VLC\n2 BLS"
+        "description": "2 908 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS30\n1 CCF4\n1 FDGP\n1 VPCE\n1 CECGC\n1 VLTT\n2 VTU\n2 VL\n1 VLC\n2 BLS"
       },
       "id": "g0ODI"
     },
@@ -57521,7 +57205,7 @@
       },
       "properties": {
         "name": "CIS Songeons (SDIS 60 - Oise)",
-        "description": "389 interventions en 2022\n\n1 VSAV\n1 VTUPA\n1 CCR\n1 VL\n1 DAL"
+        "description": "518 interventions en 2025\n\n1 VSAV\n1 VTUPA\n1 CCR\n1 VL\n1 DAL"
       },
       "id": "kwNjk"
     },
@@ -57536,7 +57220,7 @@
       },
       "properties": {
         "name": "CIS Thourotte (SDIS 60 - Oise)",
-        "description": "2 198 interventions en 2022\n\n2 VSAV\n1 VSRM\n1 FPT\n1 CCF2\n2 VTU\n1 VCYNO\n1 VLTT\n1 VPCE\n1 CEPRO\n1 CEEM\n1 CEBARGE\n1 CEBIN\n2 VL\n1 VLC\n2 BLS\n1 RTURBEX"
+        "description": "2 182 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 CCF2\n2 VTU\n1 VCYNO\n1 VLTT\n1 VPCE\n1 CEPRO\n1 CEEM\n1 CEBARGE\n1 CEBIN\n2 VL\n1 VLC\n2 BLS\n1 RTURBEX"
       },
       "id": "EyNjc"
     },
@@ -57725,6 +57409,120 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.232842,
+          49.170671
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Chambly (SDIS 60 - Oise)",
+        "description": "6 SPP\n80 SPV\n\n2 216 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 VPS\n1 FPT\n1 CCF\n1 DAL\n1 VTU\n2 VL"
+      },
+      "id": "M1NDI"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.876876,
+          49.272351
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Chaumont en Vexin (SDIS 60 - Oise)",
+        "description": "9 SPP\n65 SPV\n\n1 722 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS24\n1 CCF\n1 DAL\n1 VTP\n2 VTU\n2 VL\n1 VLPAM"
+      },
+      "id": "Q0NTg"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.397348,
+          49.388023
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Clermont (SDIS 60 - Oise)",
+        "description": "22 SPP\n80 SPV\n\n2 779 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 CCF4\n1 BEAC\n1 FDGP\n1 CMM\n2 VTU\n2 VL\n1 VLC\n1 VLTT\n1 BRS\n1 MPR"
+      },
+      "id": "k4NjI"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.902051,
+          49.443045
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS La Chapelle aux Pots (SDIS 60 - Oise)",
+        "description": "5 SPP\n59 SPV\n\n1 264 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 EPS32\n1 CCF\n1 VTU\n1 VLHR\n1 VL\n1 VLC"
+      },
+      "id": "gyMzY"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.463427,
+          49.323975
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Liancourt (SDIS 60 - Oise)",
+        "description": "13 SPP\n66 SPV\n\n2 110 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 VPS\n1 CCFS\n1 FDGP\n1 VTU\n1 VLC\n2 VL"
+      },
+      "id": "AzNzg"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.436894,
+          49.261748
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Montataire (SDIS 60 - Oise)",
+        "description": "4 SPP\n30 SPV\n\n1 523 interventions en 2025\n\n1 VSAV\n1 FPT\n1 VTU\n1 VL"
+      },
+      "id": "NGV40"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.328072,
           49.313037
         ]
@@ -57735,9 +57533,47 @@
           "labelInteractive": true
         },
         "name": "CS Mouy (SDIS 60 - Oise)",
-        "description": "6 SPP \n51 SPV \n\n1 543 interventions en 2024\n\n2 VSAV\n1 VTUPA\n1 FPT\n1 EPS18\n1 CCF2\n2 VL\n1 VLHR\n1 VLC\n1 MPR\n1 BRS\n1 LCR"
+        "description": "6 SPP \n51 SPV \n\n1 562 interventions en 2025\n\n2 VSAV\n1 VTUPA\n1 FPT\n1 EPS18\n1 CCF2\n2 VL\n1 VLHR\n1 VLC\n1 MPR\n1 BRS\n1 LCR"
       },
       "id": "gyODk"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.472031,
+          49.279705
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Nogent sur Oise (SDIS 60 - Oise)",
+        "description": "2 186 interventions en 2025\n\n1 VSAV\n1 VTUPA\n1 FPT\n1 VL"
+      },
+      "id": "U1MDc"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.256355,
+          49.557324
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Noyers Saint-Martin (SDIS 60 - Oise)",
+        "description": "427 interventions en 2025\n\n1 VSAV\n1 VSRL\n1 CCR\n1 VTU\n1 VL"
+      },
+      "id": "k3MzE"
     },
     {
       "type": "Feature",
@@ -57754,7 +57590,7 @@
           "labelInteractive": true
         },
         "name": "CS Pont Sainte Maxence (SDIS 60 - Oise)",
-        "description": "16 SPP\n70 SPV\n\n2 100 interventions en 2022\n\n2 VSAV\n1 FPTSR\n1 FDGP\n1 EPA\n1 CCF\n1 VPCE\n1 CEEM\n1 CEUMD\n2 VTU\n2 VL\n1 VLHR\n1 VLC"
+        "description": "16 SPP\n70 SPV\n\n2 072 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 FDGP\n1 EPA\n1 CCF\n1 VPCE\n1 CEEM\n1 CEUMD\n2 VTU\n2 VL\n1 VLHR\n1 VLC"
       },
       "id": "cyMTM"
     },
@@ -57782,6 +57618,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.427539,
+          49.514684
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Saint-Just en Chaussée (SDIS 60 - Oise)",
+        "description": "6 SPP\n50 SPV\n\n1 367 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 CCR\n1 EPS18\n1 VTU\n2 VL"
+      },
+      "id": "ZxZI8"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.726235,
           49.306584
         ]
@@ -57792,9 +57647,28 @@
           "labelInteractive": true
         },
         "name": "CS Verberie (SDIS 60 - Oise)",
-        "description": "10 SPP\n60 SPV\n\n1 200 interventions annuelles\n\n2 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n2 VL\n1 VLC\n1 BRS"
+        "description": "10 SPP\n60 SPV\n\n973 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 CCF\n1 VTU\n2 VL\n1 VLC\n1 BRS"
       },
       "id": "g3MzQ"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.088947,
+          49.420214
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CSP Beauvais (SDIS 60 - Oise)",
+        "description": "57 SPP\n90 SPV\n\n5 794 interventions en 2025\n\n3 VSAV\n1 VPS (Balisage)\n1 FSR\n2 FPT\n1 CCF4\n1 BEA\n1 EPS18\n1 VLTT\n1 DAP\n2 VTU\n2 VL\n1 VGD\n1 VGRIMP\n1 VIRT\n1 VCYNO\n1 VPL\n1 PCC\n1 PMA\n1 CSL\n1 BRL\n1 LCM"
+      },
+      "id": "M4MjU"
     },
     {
       "type": "Feature",
@@ -57807,7 +57681,7 @@
       },
       "properties": {
         "name": "CSP Compiegne (SDIS 60 - Oise)",
-        "description": "6 686 interventions en 2022\n\n3 VSAV\n1 FSR\n1 VBS\n2 FPT\n1 BEA32\n1 CCF2\n1 VIRT\n1 VPL\n1 VGRIMP\n1 VSD\n1 DAP\n1 VLTT\n2 VTU\n3 VL\n1 VLC\n1 VGD\n1 PCM\n1 BRS\n1 BLS\n1 BPL\n1 RPO\n1 RTURBEX"
+        "description": "6 557 interventions en 2025\n\n3 VSAV\n1 FSR\n1 VBS\n2 FPT\n1 BEA32\n1 CCF2\n1 VIRT\n1 VPL\n1 VGRIMP\n1 VSD\n1 DAP\n1 VLTT\n2 VTU\n3 VL\n1 VLC\n1 VGD\n1 PCM\n1 BRS\n1 BLS\n1 BPL\n1 RPO\n1 RTURBEX"
       },
       "id": "c5NjU"
     },
@@ -57826,24 +57700,180 @@
           "showLabel": null,
           "labelInteractive": true
         },
-        "description": "5 000 interventions annuelles\n\n2 VSAV\n1 FSR\n2 FPT\n1 FMOGP\n1 BEA\n1 CCF4\n1 FDGP\n2 VTU\n1 VGRIMP\n1 VIRT\n1 VPL\n1 VLTT GRIMP\n4 VL\n1 MPR\n1 CSL\n1 VPCE\n1 CEEM\n1 CEUSAR"
+        "description": "5 227 interventions en 2025\n\n2 VSAV\n1 FSR\n2 FPT\n1 FMOGP\n1 BEA\n1 CCF4\n1 FDGP\n2 VTU\n1 VGRIMP\n1 VIRT\n1 VPL\n1 VLTT GRIMP\n4 VL\n1 MPR\n1 CSL\n1 VPCE\n1 CEEM\n1 CEUSAR"
       },
       "id": "YwMjY"
     },
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
         "coordinates": [
-          3.075871,
-          49.13489
-        ],
-        "type": "Point"
+          2.449656,
+          49.159695
+        ]
       },
       "properties": {
-        "name": "CIS Mareuil sur Ourcq (SDIS 60 - Oise)",
-        "description": "300 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VTU-PA\n1 VL"
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Lamorlaye (SDIS 60 - Oise)",
+        "description": "21 SPP\n47 SPV\n\n2 958 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 EPS\n1 CCF4\n1 FDGP\n2 VTU\n1 VLTT\n3 VL\n1 BLS\n1 MPR"
       },
-      "id": "B8Mjo"
+      "id": "2V7w0"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.537541,
+          49.130257
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS La Chapelle en Serval (SDIS 60 - Oise)",
+        "description": "1 SPP\n35 SPV\n\n1 083 interventions en 2025\n\n1 VSAV\n1 VSRL\n1 FPT\n1 VTU\n1 VL"
+      },
+      "id": "A5MDA"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.591996,
+          49.203804
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Senlis (SDIS 60 - Oise)",
+        "description": "16 SPP\n55 SPV\n\n2 363 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 VPS\n1 FPT\n1 BEA18\n1 CCF4\n1 DA\n1 VTP\n2 VTU\n3 VL"
+      },
+      "id": "iQj9U"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.795913,
+          49.138582
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Nanteuil le Haudouin (SDIS 60 - Oise)",
+        "description": "6 SPP\n66 SPV\n\n1 673 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 VPS\n1 EPS24\n1 CCF4\n1 DAL\n1 VTU\n1 VTP\n3 VL\n1 MPR"
+      },
+      "id": "EyMDg"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.799717,
+          49.298137
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS Béthisy St Pierre (SDIS 60 - Oise)",
+        "description": "31 SPV\n\n489 interventions en 2025\n\n1 VSAV\n1 VSRL\n1 CCR\n1 VTU\n2 VL"
+      },
+      "id": "cwNjU"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.047537,
+          49.405961
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS Attichy (SDIS 60 - Oise)",
+        "description": "6 SPP\n56 SPV\n\n1 216 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 BEA\n1 CCF\n1 DAP\n1 VTU\n2 VL\n1 VLTT\n1 BRS\n1 MPR"
+      },
+      "id": "AyNDU"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.751946,
+          49.538104
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Ressons sur Matz (SDIS 60 - Oise)",
+        "description": "8 SPP\n66 SPV\n\n1 218 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 VPS\n1 FPT\n1 FDGP\n1 CCF\n1 VTU\n2 VL\n1 VLC"
+      },
+      "id": "A4OTE"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.21301,
+          49.329772
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Noailles (SDIS 60 - Oise)",
+        "description": "6 SPP\n98 SPV\n\n1 766 interventions en 2025\n\n2 VSAV\n1 VSRM\n1 FPT\n1 CCFS\n2 VTU\n2 VL\n1 VLC\n1 DAL\n1 VSSO\n1 VLPAM\n1 MPR"
+      },
+      "id": "UyNDg"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.607681,
+          48.766147
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS L'Aigle (SDIS 61 - Orne)",
+        "description": "15 SPP\n62 SPV dont 2 SSSM\n\n1 437 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 CCRL\n1 CCF4\n1 EPS32\n1 VTU\n1 VPRO\n1 VPCE\n1 CEVAR\n1 VLHR\n1 VTP\n1 VLD\n1 VLCG\n1 VLOF"
+      },
+      "id": "UyOTA"
     },
     {
       "type": "Feature",
@@ -57863,6 +57893,25 @@
         "description": "17 SPV\n\n185 interventions en 2025\n\n1 VSAV\n1 FPTL\n1 VLD"
       },
       "id": "A4Nzk"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.34932,
+          48.515663
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CIS Le Mêle sur Sarthe (SDIS 61 - Orne)",
+        "description": "36 SPV\n\n381 interventions en 2025\n\n1 VSAV\n1 FPTSR\n1 CCF4\n1 VTUHR\n1 VLOG\n1 VL"
+      },
+      "id": "E0MjU"
     },
     {
       "type": "Feature",
@@ -58091,6 +58140,25 @@
         "description": "28 SPV\n\n455 interventions en 2025\n\n1 VSAV\n1 CCR\n1 VTUHR\n1 VLCG"
       },
       "id": "A0MjQ"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.243378,
+          48.542225
+        ]
+      },
+      "properties": {
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CS Essay (SDIS 61 - Orne)",
+        "description": "32 SPV\n\n174 interventions en 2025\n\n1 VSAV\n1 CCR\n1 VLD\n1 VLCG"
+      },
+      "id": "Y0MDY"
     },
     {
       "type": "Feature",
@@ -58430,28 +58498,9 @@
           "labelInteractive": true
         },
         "name": "CSC Argentan (SDIS 61 - Orne)",
-        "description": "17 SPP\n48 SPV\n\n1 805 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 FSR\n1 EPS32\n1 CCF4\n1 VTU\n1 VLD\n1 VL\n1 VTP\n1 VLHR\n2 VPCE\n1 CEMF\n1 CEPMA\n1 CEDGP"
+        "description": "17 SPP\n49 SPV\n\n1 850 interventions en 2026\n\n2 VSAV\n1 FPTSR\n1 FSR\n1 EPS32\n1 CCF4\n1 VTU\n1 VLD\n1 VL\n1 VTP\n1 VLHR\n2 VPCE\n1 CEMF\n1 CEPMA\n1 CEDGP"
       },
       "id": "UwNzk"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.082805,
-          48.444348
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CSP Alençon (SDIS 61 - Orne)",
-        "description": "27 SPP\n92 SPV dont 2 SSSM\n\n3 600 interventions en 2025\n\n3 VSAV\n1 VSRM\n1 FPTL\n1 FPT\n1 EPS32\n1 VIRT\n1 CCF\n1 VLS\n1 VLCG\n1 VLHR\n1 VTU\n1 VTUHR\n1 CEAR\n1 CEDGP\n1 CEEM\n1 VPCE"
-      },
-      "id": "AwNzE"
     },
     {
       "type": "Feature",
@@ -58477,8 +58526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.34932,
-          48.515663
+          0.082805,
+          48.444348
         ]
       },
       "properties": {
@@ -58486,48 +58535,10 @@
           "showLabel": null,
           "labelInteractive": true
         },
-        "name": "CIS Le Mêle sur Sarthe (SDIS 61 - Orne)",
-        "description": "36 SPV\n\n381 interventions en 2025\n\n1 VSAV\n1 FPTSR\n1 CCF4\n1 VTUHR\n1 VLOG\n1 VL"
+        "name": "CSP Alençon (SDIS 61 - Orne)",
+        "description": "27 SPP\n92 SPV dont 2 SSSM\n\n3 600 interventions en 2025\n\n3 VSAV\n1 VSRM\n1 FPTL\n1 FPT\n1 EPS32\n1 VIRT\n1 CCF\n1 VLS\n1 VLCG\n1 VLHR\n1 VTU\n1 VTUHR\n1 CEAR\n1 CEDGP\n1 CEEM\n1 VPCE"
       },
-      "id": "E0MjU"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.243378,
-          48.542225
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CS Essay (SDIS 61 - Orne)",
-        "description": "32 SPV\n\n174 interventions en 2025\n\n1 VSAV\n1 CCR\n1 VLD\n1 VLCG"
-      },
-      "id": "Y0MDY"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.607681,
-          48.766147
-        ]
-      },
-      "properties": {
-        "_umap_options": {
-          "showLabel": null,
-          "labelInteractive": true
-        },
-        "name": "CIS L'Aigle (SDIS 61 - Orne)",
-        "description": "15 SPP\n62 SPV dont 2 SSSM\n\n1 437 interventions en 2025\n\n2 VSAV\n1 FPTSR\n1 CCRL\n1 CCF4\n1 EPS32\n1 VTU\n1 VPRO\n1 VPCE\n1 CEVAR\n1 VLHR\n1 VTP\n1 VLD\n1 VLCG\n1 VLOF"
-      },
-      "id": "UyOTA"
+      "id": "AwNzE"
     },
     {
       "type": "Feature",
@@ -68520,6 +68531,51 @@
     {
       "type": "Feature",
       "geometry": {
+        "coordinates": [
+          5.144064,
+          44.179176
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Malaucène (SDIS 84 - Vauccluse)",
+        "description": "530 interventions en 2025\n\n2 VSAV\n1 CCRSR\n3 CCF\n1 VTU\n1 VLHR"
+      },
+      "id": "NipEt"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.183932,
+          44.063872
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Mormoiron (SDIS 84 - Vaucluse)",
+        "description": "1 VSAV\n1 CCRL\n1 CCF\n1 VTU\n1 VLHR"
+      },
+      "id": "yzbZX"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.411357,
+          44.095738
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "CIS Sault (SDIS 84 - Vaucluse)",
+        "description": "26 SPV\n\n1 VSAV\n1 CCR\n1 CCF\n1 CCGC\n1 VTU\n1 VLHR"
+      },
+      "id": "1Wq3z"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           5.087357,
@@ -68603,47 +68659,21 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
         "coordinates": [
-          5.411357,
-          44.095738
-        ],
-        "type": "Point"
+          4.881363,
+          43.999483
+        ]
       },
       "properties": {
-        "name": "CIS Sault (SDIS 84 - Vaucluse)",
-        "description": "26 SPV\n\n1 VSAV\n1 CCR\n1 CCF\n1 CCGC\n1 VTU\n1 VLHR"
+        "_umap_options": {
+          "showLabel": null,
+          "labelInteractive": true
+        },
+        "name": "CSR Sorgues (SDIS 84 - Vaucluse)",
+        "description": "27 SPP\n65 SPV\n\nEnviron 3 500 interventions par an\n\n3 VSAV\n1 VBS\n1 FPTLSR\n1 FPT\n1 CCF4\n2 CCF3\n1 VARBC\n1 CCGC 22\n1 BLS\n1 BRS\n1 VPL\n2 VTU\n1 VLU\n2 VLHR\n2 VLC (CDC et Adj)\n1 VLCG\n1 VTP\n1 Moto\n1 MPR"
       },
-      "id": "1Wq3z"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          5.144064,
-          44.179176
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Malaucène (SDIS 84 - Vauccluse)",
-        "description": "530 interventions en 2025\n\n2 VSAV\n1 CCRSR\n3 CCF\n1 VTU\n1 VLHR"
-      },
-      "id": "NipEt"
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "coordinates": [
-          5.183932,
-          44.063872
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "name": "CIS Mormoiron (SDIS 84 - Vaucluse)",
-        "description": "1 VSAV\n1 CCRL\n1 CCF\n1 VTU\n1 VLHR"
-      },
-      "id": "yzbZX"
+      "id": "A4ODA"
     },
     {
       "type": "Feature",
@@ -69482,7 +69512,7 @@
       },
       "properties": {
         "name": "CIS Saint Laurent sur Sèvre (SDIS 85 - Vendée)",
-        "description": "1 VSAV\n1 CCR\n1 VLOD\n1 MPR"
+        "description": "38 SPV\n\n224 interventions en 2026\n\n1 VSAV\n1 CCR\n1 VLOD\n1 MPR"
       },
       "id": "4w0tE"
     },
@@ -69587,7 +69617,7 @@
       },
       "properties": {
         "name": "CIS Tiffauges (SDIS 85 - Vendée)",
-        "description": "23 SPV\n\n120 interventions annuelles\n\n1 VSAV\n1 CCR\n1 VLOD"
+        "description": "24 SPV\n\n127 interventions en 2026\n\n1 VSAV\n1 CCR\n1 VLOD"
       },
       "id": "Y4MTk"
     },
